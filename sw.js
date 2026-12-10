@@ -2,7 +2,7 @@
 //
 // Versionsnummer erhöhen (v1 -> v2 -> v3 ...), sobald sich Inhalte/Bilder
 // ändern. Nur so merkt der Browser, dass er den Cache erneuern muss.
-const CACHE_NAME = "strandbegleiter-v2";
+const CACHE_NAME = "strandbegleiter-v3";
 
 // Alle Dateien, die für die Offline-Nutzung vorab gespeichert werden sollen.
 const PRECACHE_URLS = [
