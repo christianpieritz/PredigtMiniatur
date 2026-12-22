@@ -47,7 +47,7 @@ const predigten = [
     { datum: "2027-03-14", titel: "Judika",                         vorschau: "", link: "" },
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "", link: "" },
     { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "", link: "" },
-    { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "", link: "" },
+    { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "Mit Kreuzschmerzen im Herzen...", link: "sonntage/kreuzschmerzen.html" },
 
     // --- Ostern bis Pfingsten ---
     { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "", link: "" },
