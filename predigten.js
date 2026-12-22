@@ -50,7 +50,7 @@ const predigten = [
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "", link: "" },
 
     // --- Ostern bis Pfingsten ---
-    { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "", link: "" },
+    { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "Lass alle Hoffnung mitfahren", link: "sonntage/ostern.html" },
     { datum: "2027-03-29", titel: "Ostermontag",                    vorschau: "", link: "" },
     { datum: "2027-04-04", titel: "Quasimodogeniti",                vorschau: "", link: "" },
     { datum: "2027-04-11", titel: "Miserikordias Domini",           vorschau: "", link: "" },
