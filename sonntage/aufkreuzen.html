@@ -9,6 +9,36 @@
 
     <!-- Gestaltung für alle Seiten -->
     <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Text in Kreuzform -->
+    <style>
+        /* Drei Spalten: Rand, Längsbalken, Rand.
+           Die mittlere Spalte ist so breit wie ihre längste Zeile. */
+        .kreuzform {
+            display: grid;
+            grid-template-columns: 1fr max-content 1fr;
+            margin: 30px 0;
+            color: var(--text);
+            font-size: clamp(12px, 3.9vw, 17px);
+            letter-spacing: 0;
+            line-height: 1.5;
+            white-space: nowrap;
+        }
+
+        /* Längsbalken: alle Zeilen gleich breit */
+        .kreuzform div {
+            grid-column: 2;
+            text-align-last: justify;
+        }
+
+        /* Querbalken: eine Zeile über alle drei Spalten */
+        .kreuzform .querbalken {
+            grid-column: 1 / 4;
+            width: 0;
+            min-width: 100%;
+            font-style: italic;
+        }
+    </style>
 </head>
 <body>
 
@@ -22,19 +52,21 @@
             <div class="content-blocks">
                 <div class="text-blue">
                     <span class="initiale">A</span>ufkreuzen heißt:<br>Erscheinen – oder segeln im Zickzack gegen den Wind.
-                    <span class="highlight-yellow">Kreuz, auf das ich schaue,<br>steht als Zeichen da;<br>der, dem ich vertraue,<br>ist in dir mir nah.<br>(Eckart Bücken)</span>
+                    <span class="highlight-yellow">Kreuz, auf das ich schaue,<br>steht als Zeichen da;<br>der, dem ich vertraue,<br>ist in dir mir nah.<br>(HELM 21)</span>
                 </div>
 
-                <div class="text-purple">
-                    »Kreuz ist Tr(<i>i</i>)umph«<br>
-                    in den Passionszeiten.<br>
-                    <i>Das Zeichen des Todes</i> †<br>
-                    <i>als Symbol des Lebens.</i>
-                    <br><br>
-                    Unvermutet aufgekreuzt<br>
-                    im Gegenwind der Welt.<br>
-                    Damit alle wohlbehalten<br>
-                    in Gottes Hafen finden.
+                <!-- Text in Kreuzform: jede Zeile ist ein eigenes <div>, die breite Zeile ist der Querbalken -->
+                <div class="kreuzform">
+                    <div>»Kreuz ist Tr(<i>i</i>)umph«</div>
+                    <div>in den Passionszeiten.</div>
+                    <div class="querbalken">Das Zeichen des Todes † als Symbol des Lebens.</div>
+                    <div>Unvermutet aufgekreuzt</div>
+                    <div>im Gegenwind der Welt.</div>
+                    <div>Damit alle wohlbehalten</div>
+                    <div>in Gottes Hafen finden.</div>
+                    <div>Kannst du aufkreuzen</div>
+                    <div>bei deinem Nächsten</div>
+                    <div>mit Hingabe und Liebe?</div>
                 </div>
             </div>
 
@@ -47,11 +79,8 @@
                 <!-- Bild -->
                 <img src="../bilder/heringsdorfkreuz.jpg" alt="Ein großes Holzkreuz lehnt schräg im Altarraum der Kirche in Heringsdorf, darüber leuchtet ein Stern" class="promenade-img">
 
-                <!-- Pointe -->
-                <div class="text-red-caps" style="margin-top: 20px;">Kannst du aufkreuzen<br>bei deinem Nächsten<br>mit Hingabe und Liebe?</div>
-
                 <!-- Frage -->
-                <div class="text-purple">Und? Was hat deine guten Pläne durchkreuzt?</div>
+                <div class="text-red-caps" style="margin-top: 20px;">Und? Was hat deine guten Pläne durchkreuzt?</div>
             </div>
 
         </div>
