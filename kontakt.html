@@ -88,13 +88,14 @@
     <script src="predigten.js"></script>
 
     <script>
-        // Schalter auf "ja": Der Knopf teilt die Predigtminiaturen
-        let teilenBild = 'bilder/teaser.jpg';
+        // Dieses Bild wird geteilt
+        const teilenBild = 'bilder/teaser.jpg';
+
+        // Text zum Bild, wenn der Schalter auf "ja" steht
         let teilenTitel = 'PredigtMiniaturen';
 
-        // Schalter auf "nein": Der Knopf teilt den StrandBegleiter
+        // Text zum Bild, wenn der Schalter auf "nein" steht
         if (predigtenZeigen.toLowerCase() === 'nein') {
-            teilenBild = 'bilder/teaser-strand.jpg';
             teilenTitel = 'Geistlicher StrandBegleiter';
             document.getElementById('teilenText').textContent = 'Teilen Sie den StrandBegleiter:';
         }
