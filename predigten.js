@@ -38,6 +38,7 @@ const predigten = [
 
     // --- Passionszeit ---
     { datum: "2027-02-07", titel: "Estomihi",                       vorschau: "Christsein als lebenslange Trotzphase?", link: "sonntage/trotzkoepfe.html" },
+    { datum: "2027-02-10", titel: "Aschermittwoch",                 vorschau: "Im Zickzack gegen den Wind...", link: "sonntage/aufkreuzen.html" },
     { datum: "2027-02-14", titel: "Invokavit",                      vorschau: "Wo ist dein Leben beklagenswert?", link: "sonntage/hiob.html" },
     { datum: "2027-02-14", titel: "Valentinstag",                   vorschau: "Diese Woche schon Komplimente gemacht?", link: "sonntage/komplimente.html" },
     { datum: "2027-02-21", titel: "Reminiszere",                    vorschau: "", link: "" },
