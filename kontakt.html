@@ -49,7 +49,7 @@
                     <b>Kaiser·Bäder·Kirche</b><br><br>
                 </div>
                  <div class="text-blue" style="color: #A42A04;">
-                    Teilen Sie die Predigt·Miniaturen:  
+                    <span id="teilenText">Teilen Sie die Predigt·Miniaturen:</span>
                     <button id="shareTeaserBtn" class="link-btn link-btn-red">Teilen...</button>
                 </div>
                 
@@ -83,27 +83,42 @@
                 <a href="index.html" class="share-btn">Zurück</a>
             </div>
 
-        </div> </div> <script>
+        </div> </div>
+
+    <!-- Schalter für die Predigten, steht oben in predigten.js -->
+    <script src="predigten.js"></script>
+
+    <script>
+        // Schalter auf "ja": Der Knopf teilt die Predigtminiaturen
+        let teilenBild = 'bilder/teaser.jpg';
+        let teilenTitel = 'PredigtMiniaturen';
+
+        // Schalter auf "nein": Der Knopf teilt den StrandBegleiter
+        if (predigtenZeigen.toLowerCase() === 'nein') {
+            teilenBild = 'bilder/teaser-strand.jpg';
+            teilenTitel = 'Geistlicher StrandBegleiter';
+            document.getElementById('teilenText').textContent = 'Teilen Sie den StrandBegleiter:';
+        }
+
         document.getElementById('shareTeaserBtn').addEventListener('click', async (e) => {
             e.preventDefault();
             e.stopPropagation(); 
             
-            const imageUrl = 'bilder/teaser.jpg'; 
             const button = e.currentTarget;
             const originalHTML = button.innerHTML;
 
             try {
                 button.innerText = "Lädt...";
 
-                const response = await fetch(imageUrl);
+                const response = await fetch(teilenBild);
                 const blob = await response.blob();
                 const file = new File([blob], 'teaser.jpg', { type: blob.type });
 
                 if (navigator.canShare && navigator.canShare({ files: [file] })) {
                     await navigator.share({
                         files: [file],
-                        title: 'PredigtMiniaturen',
-                        text: 'Predigtminiaturen auf predigtminiatur.de'
+                        title: teilenTitel,
+                        text: teilenTitel + ' auf predigtminiatur.de'
                     });
                 }
             } catch (err) {

@@ -1,7 +1,7 @@
 // === SCHALTER: PREDIGTMINIATUREN AUF DER STARTSEITE ===
 //
 // "ja"    Die Startseite zeigt die aktuelle Predigtminiatur.
-// "nein"  Die Startseite zeigt nur die Stationen für die Urlauber.
+// "nein"  Die Startseite zeigt den StrandBegleiter mit den Stationen für die Urlauber.
 //
 // Die Predigtseiten selbst bleiben immer über ihren Link erreichbar.
 

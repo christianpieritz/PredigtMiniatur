@@ -98,10 +98,18 @@
             text-transform: uppercase;
         }
 
-        /* Schalter in predigten.js steht auf "nein": alles zur Predigt ausblenden */
+        /* === SCHALTER in predigten.js ===
+           "ja":   alles mit class="nur-strand" ist ausgeblendet
+           "nein": alles zur Predigt ist ausgeblendet */
+        html:not(.ohne-predigten) .nur-strand,
         .ohne-predigten .predigt,
         .ohne-predigten .predigt-hinweis {
             display: none;
+        }
+
+        /* Auf dem Titelbild des StrandBegleiters steht der Text etwas tiefer */
+        .cover.nur-strand p {
+            top: 25%;
         }
 
         /* === NAVIGATION: zwei Spalten, auf dem Handy eine === */
@@ -149,6 +157,9 @@
         }
     </style>
 
+    <!-- Zählt die Besuche, ohne Cookies -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="51b90591-9e71-46f5-83ed-73d4d87147ba"></script>
+
     <!-- Schalter und Liste der Predigten: beides in predigten.js ändern -->
     <script src="predigten.js"></script>
 
@@ -156,20 +167,30 @@
     <script>
         if (predigtenZeigen.toLowerCase() === "nein") {
             document.documentElement.classList.add("ohne-predigten");
+            document.title = "Geistlicher Strand·Begleiter";
         }
     </script>
 </head>
 <body>
 
-    <h1>Predigt · Miniatur</h1>
+    <!-- Überschrift und Titelbild, wenn der Schalter auf "ja" steht -->
+    <h1 class="predigt-hinweis">Predigt · Miniatur</h1>
 
-    <div class="cover">
-        <img src="bilder/Cover.jpg" alt="Cover">
-        <p>Ein geistlicher StrandBegleiter<span class="predigt-hinweis"> und PredigtMiniaturen jeden Sonn- &amp; Feiertag</span>.</p>
+    <div class="cover predigt-hinweis">
+        <img src="bilder/Cover.jpg" alt="Cover" loading="lazy">
+        <p>Ein geistlicher StrandBegleiter und PredigtMiniaturen jeden Sonn- &amp; Feiertag.</p>
+    </div>
+
+    <!-- Überschrift und Titelbild, wenn der Schalter auf "nein" steht -->
+    <h1 class="nur-strand">Geistlicher<br>Strand·Begleiter</h1>
+
+    <div class="cover nur-strand">
+        <img src="bilder/Cover-Strand.jpg" alt="Cover" loading="lazy">
+        <p>Haltestellen für deinen Glauben in den Kaiserbädern.</p>
     </div>
 
     <div class="intro">
-        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort.</p>
+        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. <span class="nur-strand">Nimm dir einen Moment für dich.</span></p>
     </div>
 
     <!-- Datum, Titel, Vorschau und Link kommen aus der Datei predigten.js -->
