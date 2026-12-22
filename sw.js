@@ -1,86 +1,21 @@
-// === Service Worker: Geistlicher StrandBegleiter ===
+// === AUFRÄUMEN: HIER MUSS NICHTS GEÄNDERT WERDEN ===
+// Früher konnte man die Seite als App speichern. Das gibt es nicht mehr.
+// Wer die Seite damals besucht hat, hat noch alte Fassungen auf dem Gerät.
+// Diese Datei löscht sie beim nächsten Besuch und schaltet sich dann selbst ab.
 //
-// Versionsnummer erhöhen (v1 -> v2 -> v3 ...), sobald sich Inhalte/Bilder
-// ändern. Nur so merkt der Browser, dass er den Cache erneuern muss.
-const CACHE_NAME = "strandbegleiter-v3";
+// Bitte nicht löschen: Ohne diese Datei bleiben die alten Fassungen liegen.
+// Neue Seiten müssen hier nicht eingetragen werden.
 
-// Alle Dateien, die für die Offline-Nutzung vorab gespeichert werden sollen.
-const PRECACHE_URLS = [
-  "./",
-  "./index.html",
-  "./bernstein.html",
-  "./glaubetogo.html",
-  "./kontakt.html",
-  "./promenade.html",
-  "./rettungsturm.html",
-  "./schiffe.html",
-  "./seebruecke.html",
-  "./strand.html",
-  "./strandhafer.html",
-  "./strandkorb.html",
-   "./ferientheologie.html",
-      "./pfeife.html",
+// Unter diesen Namen wurden die alten Fassungen gespeichert
+const ALTE_SPEICHER = ["kirchentagebuch", "strandbegleiter-v1", "strandbegleiter-v2", "strandbegleiter-v3"];
 
-  "./toback.jpg",
-  "./bernsteinbild.jpg",
-  "./Cover.jpg",
-  "./dreikirchen.jpg",
-  "./promenadebild.jpg",
-  "./rettungsturm.jpg",
-  "./seebrueckebild.jpg",
-  "./strandbild.jpg",
-  "./strandhaferbild.jpg",
-  "./strandkorbbild.jpg",
-  "./teaser.jpg",
-  "./zelt.jpg",
-    "./wasser.jpg",
-  "./dreikirchen.png",
-  "./siegel.png",
-  "./thesenkreuz.svg",
+async function aufraeumen() {
+    for (const name of ALTE_SPEICHER) {
+        await caches.delete(name);
+    }
+    await self.registration.unregister();
+}
 
-  "./register.js",
-  "./manifest.json",
-  "./icon-192.png",
-  "./icon-512-maskable.png",
-  "./icon-512.png"
-];
-
-// --- INSTALL: Alle Dateien einmalig in den Cache laden ---
-// --- FETCH: Cache-First, mit Netzwerk-Fallback ---
-self.addEventListener("fetch", (event) => {
-  // Nur GET-Anfragen behandeln
-  if (event.request.method !== "GET") return;
-
-  // WICHTIG: Nur http und https Anfragen verarbeiten (ignoriert chrome-extension:// etc.)
-  const url = new URL(event.request.url);
-  if (!url.protocol.startsWith('http')) return;
-
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse; // Aus dem Cache (funktioniert offline)
-      }
-
-      // Nicht im Cache -> aus dem Netz laden und für später mit-cachen
-      return fetch(event.request)
-        .then((networkResponse) => {
-          // Nur erfolgreiche Standard-Antworten (Status 200, Typ 'basic') cachen.
-          // 'basic' bedeutet: Ressourcen kommen von deiner eigenen Domain.
-          // 'cors' erlaubt auch Google Fonts, falls sie korrekt übertragen wurden.
-          if (networkResponse && networkResponse.status === 200 && (networkResponse.type === 'basic' || networkResponse.type === 'cors')) {
-            const responseClone = networkResponse.clone();
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put(event.request, responseClone);
-            });
-          }
-          return networkResponse;
-        })
-        .catch(() => {
-          // Kein Netz und nicht im Cache -> Fallback bei Seitennavigation
-          if (event.request.mode === "navigate") {
-            return caches.match("./index.html");
-          }
-        });
-    })
-  );
-});
+// Sofort übernehmen, nicht erst warten, bis alle Seiten geschlossen sind
+self.addEventListener("install", () => self.skipWaiting());
+self.addEventListener("activate", (ereignis) => ereignis.waitUntil(aufraeumen()));

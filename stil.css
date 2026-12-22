@@ -1,0 +1,255 @@
+/* ==========================================================
+   GESTALTUNG FÜR ALLE SEITEN
+   Was hier geändert wird, ändert sich auf jeder Seite.
+   Ausnahmen stehen oben in der jeweiligen Seite bei <style>.
+   ========================================================== */
+
+
+/* === FARBEN === */
+:root {
+    --hintergrund: #fdfbf7;
+    --text: #2F4F4F;
+    --rot: #A42A04;
+    --gold: #7A5C2E;
+    --gelb: #C29200;
+    --blau: #2F5496;
+    --tiefblau: #1A4B75;
+    --violett: #4A124E;
+}
+
+
+/* === SCHRIFT ===
+   Cinzel liegt als Datei auf dieser Seite,
+   deshalb werden keine Daten an Google übertragen. */
+@font-face {
+    font-family: 'Cinzel';
+    src: url('cinzel.woff2') format('woff2');
+    font-weight: 400 900;
+    font-display: swap;
+}
+
+.title, .text-red-caps, .share-btn {
+    font-family: 'Cinzel', serif;
+}
+
+
+/* === GRUNDLAGEN === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 15px;
+    background-color: var(--hintergrund);
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 0.05em;
+    /* Text lässt sich nicht markieren */
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Äußerer Rahmen: füllt den Bildschirm */
+.page-wrapper {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Innere Spalte: höchstens 430 Pixel breit */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 430px;
+    padding: 10px;
+}
+
+
+/* === TEXTE === */
+
+/* Überschrift */
+.title {
+    width: 100%;
+    margin-bottom: clamp(20px, 6vw, 35px);
+    color: var(--text);
+    font-size: clamp(24px, 7.5vw, 32px);
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Bereich für den Haupttext */
+.content-blocks {
+    width: 100%;
+    margin-bottom: clamp(15px, 5vw, 25px);
+}
+
+/* Haupttext: blau, Blocksatz */
+.text-blue {
+    color: var(--tiefblau);
+    font-size: clamp(17px, 5vw, 21px);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+}
+
+/* Großer roter Anfangsbuchstabe */
+.initiale {
+    float: left;
+    margin-top: 4px;
+    margin-right: 8px;
+    color: var(--rot);
+    font-size: 3.2em;
+    font-weight: 700;
+    line-height: 0.85;
+}
+
+/* Bibelvers: gelb mit Strich am Rand */
+.highlight-yellow {
+    display: block;
+    margin: 18px 0;
+    padding-left: 12px;
+    border-left: 3px solid var(--gelb);
+    color: var(--gelb);
+    font-size: 0.9em;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-align: left;
+}
+
+/* Frage oder Gedanke: dunkel, zentriert */
+.text-purple {
+    width: 100%;
+    margin: 20px 0;
+    color: var(--text);
+    font-size: clamp(17px, 5vw, 21px);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Pointe: rot, Großbuchstaben */
+.text-red-caps {
+    width: 100%;
+    color: var(--rot);
+    font-size: clamp(16px, 4.5vw, 19px);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    line-height: 1.5;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* === SPRECHBLASEN: Gespräch in zwei Stimmen, eine links, eine rechts === */
+.sprechblasen {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+.blase-links, .blase-rechts {
+    max-width: 88%;
+    padding: 10px 16px;
+    border-radius: 16px;
+    color: var(--hintergrund);
+    font-size: clamp(16px, 4.6vw, 19px);
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+}
+
+.blase-links {
+    align-self: flex-start;
+    background-color: var(--blau);
+}
+
+.blase-rechts {
+    align-self: flex-end;
+    background-color: var(--rot);
+}
+
+
+/* === BILDER === */
+
+/* Bereich unter dem Haupttext */
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Großes Bild */
+.promenade-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Thesenkreuz: Rahmen und Bild */
+.footer-center {
+    width: 140px;
+    margin: 20px 0;
+}
+
+.siegel-kreuz-gross {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* === SEITENENDE: Zurück-Knopf und Siegel === */
+.share-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.share-btn {
+    margin-bottom: 25px;
+    padding: 6px 14px;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.2s ease;
+}
+
+.share-btn:active {
+    background: var(--gold);
+    color: var(--hintergrund);
+}
+
+.siegel-img {
+    display: block;
+    width: 100%;
+    max-width: 120px;
+    height: auto;
+}

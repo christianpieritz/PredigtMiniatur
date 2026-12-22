@@ -3,323 +3,225 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geistlicher Strand·Begleiter</title>
-    
-    <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#2F5496"> 
-<!-- iOS-spezifisch: ohne diese Zeilen sieht "Zum Home-Bildschirm" auf dem iPhone schlechter aus -->
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="StrandBegleiter">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-   <link rel="apple-touch-icon" href="icon-180.png">
-    <link rel="icon" href="icon-192.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
-  
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="51b90591-9e71-46f5-83ed-73d4d87147ba"></script>
-  
+    <title>PredigtMiniatur</title>
+
+    <!-- Farben, Schrift und Grundlagen für alle Seiten -->
+    <link rel="stylesheet" href="stil.css">
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="icon-192.png">
+
     <style>
-        :root {
-            --blue: #2F5496;
-            --gold: #7A5C2E;
-            --bg: #fdfbf7;
-            --dark: #2F4F4F;
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-
-
+        /* === GRUNDLAGEN: Farben und Schrift stehen in stil.css === */
         body {
-            background-color: var(--bg);
-            color: var(--dark);
-            font-family: 'Times New Roman', Times, serif;
-            letter-spacing: 0.02em;
-            display: flex;
-            justify-content: center;
-            min-height: 100vh;
+            display: block;
+            max-width: 460px;
+            margin: 0 auto;
             padding: 40px 15px;
-            user-select: none;
-            -webkit-user-select: none;
-            -webkit-tap-highlight-color: transparent;
+            color: var(--text);
+            letter-spacing: 0.02em;
+            text-align: center;
         }
 
-        h1, .cover p, .title, .text-red-caps, .text-red-allcaps, .share-btn, nav a {
+        h1, h2, .cover p, .knopf, nav a {
             font-family: 'Cinzel', serif;
+            font-weight: 700;
             letter-spacing: 0.1em;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 430px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 25px;
         }
 
         h1 {
             color: var(--gold);
             font-size: clamp(22px, 7vw, 30px);
-            font-weight: 700;
-            text-align: center;
             text-transform: uppercase;
         }
 
-        /* Cover Bild mit Text-Overlay */
+        /* === TITELBILD MIT TEXT === */
         .cover {
             position: relative;
-            width: 100%;
+            margin: 25px 0;
         }
 
         .cover img {
-            width: 100%;
-            height: auto;
             display: block;
+            width: 100%;
             border-radius: 4px;
         }
 
         .cover p {
             position: absolute;
-            top: 25%;
+            top: 15%;
             left: 50%;
             transform: translate(-50%, -50%);
             width: 85%;
-            text-align: center;
             color: var(--gold);
             font-size: clamp(16px, 4.5vw, 20px);
-            font-weight: bold;
             line-height: 1.4;
         }
 
+        /* === EINLEITUNG === */
         .intro {
             font-size: clamp(15px, 4.5vw, 17px);
             line-height: 1.6;
-            text-align: center;
         }
 
-        /* === RESPONSIVE 2-Spalten Navigation === */
-        .nav-grid {
-            width: 100%;
+        /* === AKTUELLE PREDIGTMINIATUR === */
+        .predigt {
+            margin: 25px 0;
+            padding: 10px;
+            border: 1px solid rgba(122, 92, 46, 0.3);
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+            line-height: 1.5;
+        }
+
+        .predigt .datum {
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .predigt h2 {
+            margin: 5px 0;
+            color: var(--rot);
+            font-size: 17px;
+            text-transform: uppercase;
+        }
+
+        .knopf {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 8px 20px;
+            background-color: var(--rot);
+            color: var(--hintergrund);
+            border-radius: 4px;
+            font-size: 13px;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        /* Schalter in predigten.js steht auf "nein": alles zur Predigt ausblenden */
+        .ohne-predigten .predigt,
+        .ohne-predigten .predigt-hinweis {
+            display: none;
+        }
+
+        /* === NAVIGATION: zwei Spalten, auf dem Handy eine === */
+        nav {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 12px;
-            margin: 10px 0;
+            margin: 35px 0;
         }
 
-        .nav-item {
-            display: block;
-            text-align: center;
-            background-color: var(--blue);
-            color: var(--bg);
-            text-decoration: none;
+        nav a {
             padding: 14px 12px;
-            font-size: 15.5px;
-            font-weight: 700;
-            text-transform: uppercase;
+            background-color: var(--blau);
+            color: var(--hintergrund);
             border-radius: 4px;
-            transition: background 0.2s;
+            font-size: 15.5px;
             line-height: 1.25;
+            text-decoration: none;
+            text-transform: uppercase;
         }
 
-        .nav-item:active {
-            transform: scale(0.98);
+        nav .dunkel {
+            background-color: var(--text);
+        }
+
+        nav .kontakt {
+            grid-column: 1 / -1;
+            background-color: var(--gold);
+        }
+
+        /* Farbe beim Antippen */
+        nav a:active, .knopf:active {
             background-color: #5E4622;
         }
 
-        .nav-item.impressum {
-            background-color: var(--gold); 
-            padding: 12px 20px;
-            font-size: 15px;
-            grid-column: 1 / -1;
+        @media (max-width: 440px) {
+            nav {
+                grid-template-columns: 1fr;
+            }
         }
-        
-/* APP BUTTON */
-.install-inline {
-    display: none;
-    background: none;
-    border: none;
-    padding: 0;
-    margin: 0;
-    color: var(--gold);
-    font: inherit;
-    cursor: pointer;
-}
-.install-inline.visible {
-    display: inline;
-}
 
-
-.ios-hint {
-    position: fixed;
-    inset: 0;
-    background: rgba(47, 79, 79, 0.45);
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    z-index: 1000;
-}
-.ios-hint[hidden] {
-    display: none;
-}
-.ios-hint-box {
-    background: var(--bg);
-    color: var(--dark);
-    width: 100%;
-    max-width: 430px;
-    padding: 24px 22px 28px;
-    border-radius: 18px 18px 0 0;
-    text-align: center;
-    font-size: 14.5px;
-    line-height: 1.65;
-    font-family: 'Times New Roman', Times, serif;
-}
-.ios-hint-box strong {
-    color: var(--gold);
-}
-.ios-hint-box button {
-    margin-top: 16px;
-    background: var(--blue);
-    color: var(--bg);
-    border: none;
-    padding: 11px 26px;
-    border-radius: 999px;
-    font-family: 'Cinzel', serif;
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-}
-
-/* APP BUTTON */
-
-
-/* Neu hinzufügen: */
-.nav-item.handgepaeck {
-    background-color: var(--dark); /* Nutzt dein vorhandenes #2F4F4F */
-}
-
-
-/* Schaltet bei allen Displays, die schmaler als 440 Pixel sind (z. B. iPhone 16e), auf 1 Spalte um */
-@media (max-width: 440px) {
-    .nav-grid {
-        grid-template-columns: 1fr;
-    }
-    .nav-item {
-        padding: 15px 20px;
-        font-size: 16px;
-    }
-}
-          
-
+        /* === SIEGEL === */
         footer img {
-            max-width: 120px;
-            height: auto;
-            margin-top: 15px;
+            width: 120px;
         }
     </style>
+
+    <!-- Schalter und Liste der Predigten: beides in predigten.js ändern -->
+    <script src="predigten.js"></script>
+
+    <!-- Fragt den Schalter ab, bevor die Seite erscheint, hier muss nichts geändert werden -->
+    <script>
+        if (predigtenZeigen.toLowerCase() === "nein") {
+            document.documentElement.classList.add("ohne-predigten");
+        }
+    </script>
 </head>
 <body>
-    <div class="container">
-        <h1>Geistlicher<br>Strand·Begleiter</h1>
-        
-        <div class="cover">
-            <img src="Cover.jpg" alt="Cover">
-            <p>Haltestellen für deinen Glauben in den Kaiserbädern.</p>
-        </div>
-        
-        <p class="intro">
-            Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. Nimm dir einen Moment für dich. <button id="installBtn" class="install-inline" type="button" hidden>(Hier zum Homescreen hinzufügen.)</button>
-        </p>
 
-        <nav class="nav-grid">
-            <a href="ferientheologie.html" class="nav-item handgepaeck">Feriensegen</a>
-            <a href="promenade.html" class="nav-item">Promenade</a>
-            <a href="strandkorb.html" class="nav-item">Strandkorb</a>
-            <a href="strand.html" class="nav-item">Am Strand</a>
-            <a href="strandhafer.html" class="nav-item">An den Dünen</a>
-            <a href="rettungsturm.html" class="nav-item">Rettungsturm</a>
-            <a href="bernstein.html" class="nav-item">Bernstein</a>
-            <a href="seebruecke.html" class="nav-item">Seebrücke</a>
-            <a href="schiffe.html" class="nav-item">Schiffe</a>
-           <a href="glaubetogo.html" class="nav-item handgepaeck">Handgepäck</a>
-   
-            <a href="kontakt.html" class="nav-item impressum">Kontakt</a>
-       </nav>
+    <h1>Predigt · Miniatur</h1>
 
-<footer>
-    <a href="pfeife.html" class="secret-link">
-        <img src="siegel.png" alt="Siegel">
-    </a> </footer>
+    <div class="cover">
+        <img src="bilder/Cover.jpg" alt="Cover">
+        <p>Ein geistlicher StrandBegleiter<span class="predigt-hinweis"> und PredigtMiniaturen jeden Sonn- &amp; Feiertag</span>.</p>
     </div>
 
-
-    <div id="iosHint" class="ios-hint" hidden>
-        <div class="ios-hint-box">
-            <p>
-                Tippe auf <strong>Teilen</strong>
-                und wähle 
-                <strong>„Zum Home-Bildschirm“</strong>.
-            </p>
-            <button id="iosHintClose" type="button">Okay</button>
-        </div>
+    <div class="intro">
+        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort.</p>
     </div>
 
+    <!-- Datum, Titel, Vorschau und Link kommen aus der Datei predigten.js -->
+    <div class="predigt">
+        <p class="datum" id="datum"></p>
+        <h2 id="titel">Predigtminiatur</h2>
+        <p id="vorschau"></p>
+        <a class="knopf" id="link" href="sonntage/platzhalter.html">Weiterlesen</a>
+    </div>
+
+    <nav>
+        <a href="ferientheologie.html" class="dunkel">Feriensegen</a>
+        <a href="promenade.html">Promenade</a>
+        <a href="strandkorb.html">Strandkorb</a>
+        <a href="strand.html">Am Strand</a>
+        <a href="strandhafer.html">An den Dünen</a>
+        <a href="rettungsturm.html">Rettungsturm</a>
+        <a href="bernstein.html">Bernstein</a>
+        <a href="seebruecke.html">Seebrücke</a>
+        <a href="schiffe.html">Schiffe</a>
+        <a href="glaubetogo.html" class="dunkel">Handgepäck</a>
+        <a href="kontakt.html" class="kontakt">Kontakt</a>
+    </nav>
+
+    <footer>
+        <a href="pfeife.html"><img src="bilder/siegel.png" alt="Siegel"></a>
+    </footer>
+
+    <!-- Zeigt die aktuelle Predigt an, hier muss nichts geändert werden -->
     <script>
-    (function () {
-        const installBtn = document.getElementById('installBtn');
-        const iosHint = document.getElementById('iosHint');
-        const iosHintClose = document.getElementById('iosHintClose');
+        // Nur fertige Predigten nehmen, also Zeilen mit einem Link, und nach Datum sortieren
+        const fertige = predigten.filter((predigt) => predigt.link !== "");
+        fertige.sort((a, b) => a.datum.localeCompare(b.datum));
 
-        const isStandalone =
-            window.matchMedia('(display-mode: standalone)').matches ||
-            window.navigator.standalone === true;
+        // Gezeigt wird die letzte Predigt, deren Tag schon gekommen ist.
+        // Vor dem ersten Datum wird die erste Predigt angekündigt.
+        const heute = new Date();
+        let aktuell = fertige[0];
 
-        if (isStandalone) return;
-
-        const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-        let deferredPrompt = null;
-
-        window.addEventListener('beforeinstallprompt', (e) => {
-            e.preventDefault();
-            deferredPrompt = e;
-            installBtn.hidden = false;
-            installBtn.classList.add('visible');
-        });
-
-        if (isIOS) {
-            installBtn.hidden = false;
-            installBtn.classList.add('visible');
+        for (const predigt of fertige) {
+            if (new Date(predigt.datum + "T00:00") <= heute) {
+                aktuell = predigt;
+            }
         }
 
-        installBtn.addEventListener('click', async () => {
-            if (deferredPrompt) {
-                deferredPrompt.prompt();
-                await deferredPrompt.userChoice;
-                deferredPrompt = null;
-                installBtn.hidden = true;
-            } else if (isIOS) {
-                iosHint.hidden = false;
-            }
-        });
+        // Aus 2027-01-06 wird 06.01.2027
+        const [jahr, monat, tag] = aktuell.datum.split("-");
 
-        iosHintClose?.addEventListener('click', () => {
-            iosHint.hidden = true;
-        });
-
-        window.addEventListener('appinstalled', () => {
-            installBtn.hidden = true;
-        });
-    })();
+        document.getElementById("datum").textContent = "Sonn- / Feiertag, " + tag + "." + monat + "." + jahr;
+        document.getElementById("titel").textContent = aktuell.titel;
+        document.getElementById("vorschau").textContent = aktuell.vorschau;
+        document.getElementById("link").href = aktuell.link;
     </script>
-    <script src="register.js"></script>
-
-
-
 </body>
 </html>

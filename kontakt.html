@@ -5,196 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stil.css">
 
+    <!-- Ausnahmen nur für diese Seite -->
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        .text-blue { display: flex; flex-direction: column; align-items: center; }
 
-        body {
-            background-color: #fdfbf7;
-            font-family: 'Times New Roman', Times, serif;
-            letter-spacing: 0.05em;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px 15px;
-            user-select: none;
-            -webkit-user-select: none;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        .text-red-caps, 
-        .share-btn,
-        .link-btn { 
-            font-family: 'Cinzel', serif;
-        }
-
-        .page-wrapper {
-            color: inherit;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            width: 100%;
-            flex: 1;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 430px;
-            padding: 10px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-        }
-  
- 
-        
-        .initiale {
-            color: #A42A04;
-            font-size: 3.2em;
-            float: left;
-            line-height: 0.85;
-            margin-top: 4px;
-            margin-right: 8px;
-            font-weight: 700;
-            display: block;
-        }
-
-        .content-blocks {
-            width: 100%;
-            margin-bottom: clamp(15px, 5vw, 25px);
-        }
-
-        .text-blue {
-            color: #1A4B75;
-            font-size: clamp(17px, 5vw, 21px);
-            font-weight: 500;
-            line-height: 1.6;
-            text-align: justify;
-            letter-spacing: 0.02em;
-            -webkit-hyphens: auto;
-            -ms-hyphens: auto;
-            hyphens: auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        /* Styling für den neuen gelb/goldenen Button */
+        /* Ausgefüllte Knöpfe */
         .link-btn {
-            display: inline-block;
-            background: #7A5C2E;
-            color: #fdfbf7;
-            border: 1px solid #7A5C2E;
-            padding: 10px 20px;
-            font-size: 13px;
-            letter-spacing: 0.08em;
-            cursor: pointer;
-            border-radius: 4px;
-            transition: all 0.2s ease;
-            text-transform: uppercase;
-            font-weight: 700;
-            text-decoration: none;
             margin-top: 15px;
-            text-align: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .link-btn:active {
-            background: transparent;
-            color: #7A5C2E;
-        }
-
-        .footer-section {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-top: 10px;
-        }
-
-        .text-purple {
-            color: #2F4F4F;
-            font-size: clamp(17px, 5vw, 21px);
-            font-weight: 500;
-            line-height: 1.6;
-            letter-spacing: 0.02em;
-            text-align: center;
-            width: 100%;
-            margin: 20px 0;
-        }
-
-        /* Zentrierung und Styling für das neue Bild */
-        .footer-image {
-            display: block;
-            max-width: 100%;
-            height: auto;
-            margin: 0 auto 20px auto;
-        }
-
-        .text-red-caps {
-            color: #A42A04;
-            font-size: clamp(16px, 4.5vw, 19px);
-            font-weight: 500;
-            line-height: 1.5;
-            text-align: center;
-            letter-spacing: 0.05em;
-            width: 100%;
-            text-transform: uppercase;
-        }
-
-        .share-container {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin-top: 25px;
-            margin-bottom: 20px;
-        }
-
-        .share-btn {
-            background: transparent;
-            border: 1px solid #7A5C2E;
-            color: #7A5C2E;
-            padding: 6px 14px;
-            font-size: 11px;
-            letter-spacing: 0.1em;
-            cursor: pointer;
+            padding: 10px 20px;
+            background: var(--gold);
+            border: 1px solid var(--gold);
             border-radius: 4px;
-            transition: all 0.2s ease;
-            text-transform: uppercase;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            color: var(--hintergrund);
+            cursor: pointer;
+            font-family: 'Cinzel', serif;
+            font-size: 13px;
             font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
+            letter-spacing: 0.08em;
+            text-align: center;
             text-decoration: none;
-            margin-bottom: 25px;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
         }
+        .link-btn-red { background: var(--rot); border-color: var(--rot); }
+        .link-btn:active { background: transparent; color: var(--gold); }
+        .link-btn-red:active { color: var(--rot); }
 
-        .share-btn:active {
-            background: #7A5C2E;
-            color: #fdfbf7;
-        }
-
-        /* Zusätzliches Styling für den roten Share-Button */
-        .link-btn-red {
-            background: #A42A04;
-            border: 1px solid #A42A04;
-        }
-        .link-btn-red:active {
-            background: transparent;
-            color: #A42A04;
-        }
+        /* Bild der drei Kirchen */
+        .footer-image { max-width: 100%; height: auto; margin-bottom: 20px; }
     </style>
 </head>
 <body>
@@ -208,7 +49,7 @@
                     <b>Kaiser·Bäder·Kirche</b><br><br>
                 </div>
                  <div class="text-blue" style="color: #A42A04;">
-                    Teilen Sie den StrandBegleiter:  
+                    Teilen Sie die Predigt·Miniaturen:  
                     <button id="shareTeaserBtn" class="link-btn link-btn-red">Teilen...</button>
                 </div>
                 
@@ -227,12 +68,12 @@
                   Unter unseren Kirchtürmen, in unseren Kirchenschiffen, im Gottesdienst in Bansin und Ahlbeck um 9:30 Uhr, in Heringsdorf um 11 Uhr. 
                 </div>
                 
-                <img src="dreikirchen.png" alt="Dreikirchen" class="footer-image">
+                <img src="bilder/dreikirchen.png" alt="Dreikirchen" class="footer-image">
         
 <div class="text-purple">
-                 Ihre digitale Flaschenpost geht an: <a href="mailto:info@kirche-auf-usedom.de?subject=GeistlicherStrandBegleiter" style="color: inherit;">info@kirche-auf-usedom.de</a><br>
-                    Strandgut aus unserer Gemeinde findet sich auf Instagram: <a href="https://www.instagram.com/kaiserbaederkirche" target="_blank" style="color: inherit; text-decoration: underline;">@kaiserbaederkirche</a> <br>
-                      <small style="display: block; margin-top: 15px; font-weight: bold; color: #555;">
+                 Ihre digitale Flaschenpost geht an: <a href="mailto:info@kirche-auf-usedom.de?subject=GeistlicherStrandBegleiter" style="color: inherit;">info@kirche-auf-usedom.de</a>
+                    Strandgut aus unserer Gemeinde findet sich auf Instagram: <a href="https://www.instagram.com/kaiserbaederkirche" target="_blank" style="color: inherit; text-decoration: underline;">@kaiserbaederkirche</a><br>
+                   <small style="display: block; margin-top: 15px; font-weight: bold; color: #555;">
         V.i.S.d.P. & © Dr. Christian Pieritz
     </small>
                 </div>
@@ -247,7 +88,7 @@
             e.preventDefault();
             e.stopPropagation(); 
             
-            const imageUrl = 'teaser.jpg'; 
+            const imageUrl = 'bilder/teaser.jpg'; 
             const button = e.currentTarget;
             const originalHTML = button.innerHTML;
 
@@ -261,8 +102,8 @@
                 if (navigator.canShare && navigator.canShare({ files: [file] })) {
                     await navigator.share({
                         files: [file],
-                        title: 'Geistlicher Strandbegleiter',
-                        text: 'Geistlicher Strandbegleiter auf predigtminiatur.de'
+                        title: 'PredigtMiniaturen',
+                        text: 'Predigtminiaturen auf predigtminiatur.de'
                     });
                 }
             } catch (err) {
@@ -272,6 +113,5 @@
             }
         });
     </script>
-<script src="register.js"></script>
 </body>
 </html>
