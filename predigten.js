@@ -46,7 +46,7 @@ const predigten = [
     { datum: "2027-03-07", titel: "Lätare",                         vorschau: "", link: "" },
     { datum: "2027-03-14", titel: "Judika",                         vorschau: "", link: "" },
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "", link: "" },
-    { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "", link: "" },
+    { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "Lebensmittel & Luxus beieinander", link: "sonntage/gruendonnerstag.html" },
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "", link: "" },
 
     // --- Ostern bis Pfingsten ---
