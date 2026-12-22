@@ -43,7 +43,7 @@ const predigten = [
     { datum: "2027-02-14", titel: "Valentinstag",                   vorschau: "Diese Woche schon Komplimente gemacht?", link: "sonntage/komplimente.html" },
     { datum: "2027-02-21", titel: "Reminiszere",                    vorschau: "", link: "" },
     { datum: "2027-02-28", titel: "Okuli",                          vorschau: "", link: "" },
-    { datum: "2027-03-07", titel: "Lätare",                         vorschau: "", link: "" },
+    { datum: "2027-03-07", titel: "Lätare",                         vorschau: "Da ruft dich einer!", link: "sonntage/weckruf.html" },
     { datum: "2027-03-14", titel: "Judika",                         vorschau: "", link: "" },
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "", link: "" },
     { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "", link: "" },
