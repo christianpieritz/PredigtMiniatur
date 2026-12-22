@@ -5,7 +5,7 @@
 //
 // Die Predigtseiten selbst bleiben immer über ihren Link erreichbar.
 
-const predigtenZeigen = "ja";
+const predigtenZeigen = "nein";
 
 
 // === LISTE DER PREDIGTMINIATUREN ===
