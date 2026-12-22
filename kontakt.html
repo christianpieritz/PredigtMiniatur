@@ -44,38 +44,36 @@
         <div class="container">
 
             <div class="content-blocks">
-            
-               <div class="text-red-caps" style="font-size: 150%;">
+                <div class="text-red-caps" style="font-size: 150%;">
                     <b>Kaiser·Bäder·Kirche</b><br><br>
                 </div>
-                 <div class="text-blue" style="color: #A42A04;">
+
+                <div class="text-blue" style="color: var(--rot);">
                     <span id="teilenText">Teilen Sie die Predigt·Miniaturen:</span>
-                    <button id="shareTeaserBtn" class="link-btn link-btn-red">Teilen...</button>
+                    <button id="teilenKnopf" class="link-btn link-btn-red">Teilen...</button>
                 </div>
-                
-                
+
                 <div class="text-blue" style="margin-top: 20px; text-align: center;">
-                    Alle kirchlichen Veranstaltungen der Insel Usedom finden Sie auf: 
+                    Alle kirchlichen Veranstaltungen der Insel Usedom finden Sie auf:
                     <a href="https://kirche-auf-usedom.de" target="_blank" class="link-btn">kirche-auf-usedom.de</a>
                 </div>
             </div>
 
             <div class="footer-section">
-                  <div class="text-red-caps">
-                Lass Dich etwas »an·himmeln«.
-                </div>
+                <div class="text-red-caps">Lass Dich etwas »an·himmeln«.</div>
+
                 <div class="text-purple">
-                  Unter unseren Kirchtürmen, in unseren Kirchenschiffen, im Gottesdienst in Bansin und Ahlbeck um 9:30 Uhr, in Heringsdorf um 11 Uhr. 
+                    Unter unseren Kirchtürmen, in unseren Kirchenschiffen, im Gottesdienst in Bansin und Ahlbeck um 9:30 Uhr, in Heringsdorf um 11 Uhr.
                 </div>
-                
+
                 <img src="bilder/dreikirchen.png" alt="Dreikirchen" class="footer-image">
-        
-<div class="text-purple">
-                 Ihre digitale Flaschenpost geht an: <a href="mailto:info@kirche-auf-usedom.de?subject=GeistlicherStrandBegleiter" style="color: inherit;">info@kirche-auf-usedom.de</a>
-                    Strandgut aus unserer Gemeinde findet sich auf Instagram: <a href="https://www.instagram.com/kaiserbaederkirche" target="_blank" style="color: inherit; text-decoration: underline;">@kaiserbaederkirche</a><br>
-                   <small style="display: block; margin-top: 15px; font-weight: bold; color: #555;">
-        V.i.S.d.P. & © Dr. Christian Pieritz
-    </small>
+
+                <div class="text-purple">
+                    Ihre digitale Flaschenpost geht an: <a href="mailto:info@kirche-auf-usedom.de?subject=GeistlicherStrandBegleiter" style="color: inherit;">info@kirche-auf-usedom.de</a>
+                    Strandgut aus unserer Gemeinde findet sich auf Instagram: <a href="https://www.instagram.com/kaiserbaederkirche" target="_blank" style="color: inherit;">@kaiserbaederkirche</a><br>
+                    <small style="display: block; margin-top: 15px; font-weight: bold; color: #555;">
+                        V.i.S.d.P. &amp; © Dr. Christian Pieritz
+                    </small>
                 </div>
             </div>
 
@@ -83,49 +81,49 @@
                 <a href="index.html" class="share-btn">Zurück</a>
             </div>
 
-        </div> </div>
+        </div>
+    </div>
 
     <!-- Schalter für die Predigten, steht oben in predigten.js -->
     <script src="predigten.js"></script>
 
     <script>
         // Schalter auf "ja": Der Knopf teilt die Predigtminiaturen
-        let teilenBild = 'bilder/teaser.jpg';
-        let teilenTitel = 'PredigtMiniaturen';
+        let teilenBild = "bilder/teaser.jpg";
+        let teilenTitel = "PredigtMiniaturen";
 
         // Schalter auf "nein": Der Knopf teilt den StrandBegleiter
-        if (predigtenZeigen.toLowerCase() === 'nein') {
-            teilenBild = 'bilder/teaser-strand.jpg';
-            teilenTitel = 'Geistlicher StrandBegleiter';
-            document.getElementById('teilenText').textContent = 'Teilen Sie den StrandBegleiter:';
+        if (predigtenZeigen.toLowerCase() === "nein") {
+            teilenBild = "bilder/teaser-strand.jpg";
+            teilenTitel = "Geistlicher StrandBegleiter";
+            document.getElementById("teilenText").textContent = "Teilen Sie den StrandBegleiter:";
         }
 
-        document.getElementById('shareTeaserBtn').addEventListener('click', async (e) => {
-            e.preventDefault();
-            e.stopPropagation(); 
-            
-            const button = e.currentTarget;
-            const originalHTML = button.innerHTML;
+        const knopf = document.getElementById("teilenKnopf");
+
+        knopf.addEventListener("click", async () => {
+            knopf.textContent = "Lädt...";
 
             try {
-                button.innerText = "Lädt...";
+                // Bild laden und zum Teilen vorbereiten
+                const antwort = await fetch(teilenBild);
+                const bild = new File([await antwort.blob()], "teaser.jpg", { type: "image/jpeg" });
 
-                const response = await fetch(teilenBild);
-                const blob = await response.blob();
-                const file = new File([blob], 'teaser.jpg', { type: blob.type });
-
-                if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                if (navigator.canShare && navigator.canShare({ files: [bild] })) {
                     await navigator.share({
-                        files: [file],
+                        files: [bild],
                         title: teilenTitel,
-                        text: teilenTitel + ' auf predigtminiatur.de'
+                        text: teilenTitel + " auf predigtminiatur.de"
                     });
+                } else {
+                    // Manche Computer können nicht teilen: dann das Bild einfach öffnen
+                    location.href = teilenBild;
                 }
-            } catch (err) {
-                // Stilles Beenden bei Fehlern oder Abbruch
-            } finally {
-                button.innerHTML = originalHTML;
+            } catch (fehler) {
+                // Teilen abgebrochen: nichts tun
             }
+
+            knopf.textContent = "Teilen...";
         });
     </script>
 </body>
