@@ -44,7 +44,7 @@ const predigten = [
     { datum: "2027-02-21", titel: "Reminiszere",                    vorschau: "", link: "" },
     { datum: "2027-02-28", titel: "Okuli",                          vorschau: "", link: "" },
     { datum: "2027-03-07", titel: "Lätare",                         vorschau: "", link: "" },
-    { datum: "2027-03-14", titel: "Judika",                         vorschau: "", link: "" },
+    { datum: "2027-03-14", titel: "Judika",                         vorschau: "Das gute Leben braucht mehr als Auge um Auge...", link: "sonntage/augeumauge.html" },
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "", link: "" },
     { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "", link: "" },
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "", link: "" },
