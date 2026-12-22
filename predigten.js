@@ -52,7 +52,7 @@ const predigten = [
     // --- Ostern bis Pfingsten ---
     { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "", link: "" },
     { datum: "2027-03-29", titel: "Ostermontag",                    vorschau: "", link: "" },
-    { datum: "2027-04-04", titel: "Quasimodogeniti",                vorschau: "", link: "" },
+    { datum: "2027-04-04", titel: "Quasimodogeniti",                vorschau: "Sätze, da geht der Himmel über uns auf...", link: "sonntage/wohlgefallen.html" },
     { datum: "2027-04-11", titel: "Miserikordias Domini",           vorschau: "", link: "" },
     { datum: "2027-04-18", titel: "Jubilate",                       vorschau: "", link: "" },
     { datum: "2027-04-25", titel: "Kantate",                        vorschau: "", link: "" },
