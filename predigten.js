@@ -98,6 +98,7 @@ const predigten = [
     // --- Advent und Weihnachten ---
     { datum: "2027-11-28", titel: "1. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-05", titel: "2. Advent",                      vorschau: "", link: "" },
+    { datum: "2027-12-06", titel: "Nikolaus",                       vorschau: "In den Schuhen steckt, was Freude macht", link: "sonntage/nikolaus.html" },
     { datum: "2027-12-12", titel: "3. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-19", titel: "4. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-24", titel: "Heiligabend",                    vorschau: "Auf Knien, auf Augenhöhe", link: "sonntage/mitmenschlichkeit.html" },
