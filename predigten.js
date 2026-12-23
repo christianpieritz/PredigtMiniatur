@@ -74,7 +74,7 @@ const predigten = [
     { datum: "2027-07-04", titel: "6. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       vorschau: "", link: "" },
-    { datum: "2027-07-25", titel: "9. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-07-25", titel: "9. Sonntag n. Trinitatis",       vorschau: "Große und kleine Lasten auf den Schultern...", link: "sonntage/sorgen.html" },
     { datum: "2027-08-01", titel: "10. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2027-08-08", titel: "11. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2027-08-15", titel: "12. Sonntag n. Trinitatis",      vorschau: "", link: "" },
