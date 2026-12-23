@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Erntedank</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: das Rechteck mit dem Fleck -->
+    <style>
+        .fleck {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px 20px;
+            margin-bottom: 22px;
+            color: var(--text);
+            font-size: clamp(17px, 5vw, 21px);
+            font-style: italic;
+            letter-spacing: 0.02em;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* Auf dem Handy ungefähr in echter Größe */
+        .fleck svg {
+            width: 182px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Erntedank</h1>
+
+            <!-- Rechteck mit Fleck, daneben die Frage.
+                 Maße in Millimetern wie im Text: Rechteck 28 x 12 = 336, Fleck = 3 -->
+            <div class="fleck">
+                <svg viewBox="-0.5 -0.5 29 13" role="img" aria-label="Ein leeres Rechteck, darin ein kleiner dunkler Fleck">
+                    <rect width="28" height="12" fill="none" stroke="currentColor" stroke-width="0.4"/>
+                    <ellipse cx="21.5" cy="4.3" rx="1.02" ry="0.94" fill="currentColor"/>
+                </svg>
+                <div>Was siehst du?<br>Den Fleck?</div>
+            </div>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Liedvers -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">D</span>ankbarkeit beginnt, wenn du nicht allein die dunklen Flecken siehst – sondern auch das weite Feld, auf dem deine Lebenssaat ganz selbstverständlich grünt.
+                    <span class="highlight-yellow" style="clear: both;">Alle gute Gabe kommt her von Gott dem Herrn, drum dankt ihm, dankt, drum dankt ihm, dankt und hofft auf ihn.<br>(EG&nbsp;508)</span>
+                    Der dunkle Fleck macht 3&nbsp;mm² von 336&nbsp;mm² aus – nicht mal 1&nbsp;% – und doch springt er ins Auge.
+                    Wie viel mehr sind doch die 333 guten Gaben in deinem Leben?
+                    Sieh dir nur drei an:
+                </div>
+
+                <!-- Drei leere Zeilen zum Weiterdenken -->
+                <div class="text-blue" style="margin-top: 6px; padding-left: 12px;">–<br>–<br>–</div>
+
+                <!-- Dank -->
+                <div class="text-purple" style="margin-bottom: 0;">
+                    <b style="font-size: 1.5em;">333</b> mal Dank nach&nbsp;oben.<br>
+                    <i>Danke Gott – Amen!</i>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild -->
+                <img src="../bilder/erntekrone.jpg" alt="Erntekrone aus Ähren mit orangeroten Beeren und langen bunten Bändern, sie hängt in der Kirche zwischen zwei bunten Fenstern" class="promenade-img">
+
+                <!-- Pointe -->
+                <div class="text-red-caps" style="margin-top: 20px;">Loben zieht nach oben – Danken&nbsp;schützt vor&nbsp;Wanken!</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
