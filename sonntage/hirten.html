@@ -10,10 +10,14 @@
     <!-- Gestaltung für alle Seiten -->
     <link rel="stylesheet" href="../stil.css">
 
-    <!-- Nur für diese Seite: Abstand zwischen den Absätzen -->
+    <!-- Nur für diese Seite: Abstand zwischen den Absätzen, letzter Satz in Rot -->
     <style>
         .absatz + .absatz {
             margin-top: 18px;
+        }
+
+        .kitschig {
+            color: var(--rot);
         }
     </style>
 </head>
@@ -54,6 +58,7 @@
                     Es käme doch niemand, der das Verirrte zurückbringt und das Schwache stärkt.
                     Wo kämen wir auch hin mit so einem guten Hirten.
                     Zu saftigen Auen, grünen Tälern, zu frischem Wasser und hoffentlich Hügeln voller Wein – wo die Wölfe bei den Lämmern wohnen.
+                    <em class="kitschig">Wie kitschig.</em>
                     <span class="highlight-yellow">(Zu Ezechiel 34)</span>
                 </div>
             </div>
@@ -66,9 +71,6 @@
 
                 <!-- Bild -->
                 <img src="../bilder/allee.jpg" alt="Leere Landstraße unter alten Alleebäumen, daneben ein grünes Feld im Abendlicht" class="promenade-img">
-
-                <!-- Pointe -->
-                <div class="text-red-caps" style="margin-top: 20px;">Wie kitschig.</div>
 
                 <!-- Frage -->
                 <div class="text-purple">Und? Welchen Hirten läufst du so nach?</div>
