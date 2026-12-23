@@ -78,6 +78,12 @@ body {
 
 /* === TEXTE === */
 
+/* Überschriften, Fragen und Pointen: der Browser verteilt die Zeilen gleichmäßig,
+   deshalb braucht es dort keine festen Umbrüche mit <br> */
+.title, .text-purple, .text-red-caps {
+    text-wrap: balance;
+}
+
 /* Überschrift */
 .title {
     width: 100%;
