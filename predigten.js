@@ -89,7 +89,7 @@ const predigten = [
     { datum: "2027-08-29", titel: "14. Sonntag n. Trinitatis",      stichwort: "Himmelspost",                vorschau: "", link: "" },
     { datum: "2027-09-05", titel: "15. Sonntag n. Trinitatis",      stichwort: "Sorgen",                     vorschau: "Große und kleine Lasten auf den Schultern...", link: "sonntage/sorgen.html" },
     { datum: "2027-09-12", titel: "16. Sonntag n. Trinitatis",      stichwort: "Untiefen",                   vorschau: "", link: "" },
-    { datum: "2027-09-19", titel: "17. Sonntag n. Trinitatis",      stichwort: "Gottessouvenir",             vorschau: "", link: "" },
+    { datum: "2027-09-19", titel: "17. Sonntag n. Trinitatis",      stichwort: "Gottessouvenir",             vorschau: "Vier Buchstaben für deinen Alltag...", link: "sonntage/gottessouvenir.html" },
     { datum: "2027-09-26", titel: "18. Sonntag n. Trinitatis",      stichwort: "Gebote",                     vorschau: "", link: "" },
     { datum: "2027-10-03", titel: "Erntedank",                      stichwort: "Erntedank",                  vorschau: "", link: "" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
