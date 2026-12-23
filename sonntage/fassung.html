@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Fassung</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: goldene Schrift auf Schwarz, wie im Buch -->
+    <style>
+        :root {
+            --hintergrund: #000000;
+            --text: #FAA914;
+            --tiefblau: #FAA914;
+            --rot: #FAA914;
+            --gold: #FAA914;
+        }
+
+        /* Kleine Zeichen vor "Geburtsdatum" und "Todestag" */
+        .zeichen { height: 0.9em; vertical-align: 0.1em; }
+
+        /* Stern, Stern mit Kreuz und Kreuz nebeneinander */
+        .zeichenreihe {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 30px 0;
+        }
+
+        .zeichenreihe img { width: 56px; }
+
+        /* Großer Pfeil */
+        .pfeil { width: 130px; margin: 25px 0 15px; }
+
+        /* Thesenkreuz in Weiß */
+        .siegel-kreuz-gross { filter: brightness(0) invert(1); }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Fassung</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben -->
+            <div class="content-blocks">
+                <div class="text-blue" style="text-align: left;">
+                    <span class="initiale">A</span>m Anfang der Stern<br>von Bethlehem.<br>Am Ende das Kreuz Jesu.
+                </div>
+
+                <!-- Wie auf einem Grabstein -->
+                <div class="text-purple">
+                    <img src="../bilder/fassung-stern.png" alt="Stern" class="zeichen"> <i>Geburtsdatum</i> –
+                    <img src="../bilder/fassung-kreuz.png" alt="Kreuz" class="zeichen"> <i>Todestag.</i><br>
+                    So steht es auf den Grabsteinen.
+                </div>
+
+                <div class="text-blue">
+                    Unser Leben ist in die Jesus-Christus-Geschichte eingefasst.
+                    Am Anfang jubelnde Engelschöre.
+                    Am Ende der Tod – und im Stern steckt schon das Kreuz.
+                </div>
+
+                <!-- Drei Zeichen: Im Stern steckt das Kreuz -->
+                <div class="zeichenreihe">
+                    <img src="../bilder/fassung-stern.png" alt="Ein goldener Stern">
+                    <img src="../bilder/fassung-sternkreuz.png" alt="Derselbe Stern, darin leuchtet rot ein Kreuz">
+                    <img src="../bilder/fassung-kreuz.png" alt="Nur noch das Kreuz, in Gold">
+                </div>
+
+                <div class="text-purple">Alles dazwischen soll auch<br>im Geiste Jesu sein.</div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Pointe -->
+                <div class="text-red-caps">So wird aus dem Kreuz<br>ein Pfeil.</div>
+
+                <!-- Pfeil -->
+                <img src="../bilder/fassung-pfeil.png" alt="Das goldene Kreuz mit roter Spitze, ein Pfeil nach oben" class="pfeil">
+
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
