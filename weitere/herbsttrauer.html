@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>HerbstTrauer</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Groß- und Kleinschreibung im Titel bleibt sichtbar,
+         die drei Zeilen stehen eingerückt wie im Buch -->
+    <style>
+        .title { letter-spacing: 0.12em; text-transform: none; }
+        .text-blue { text-align: left; }
+        .text-purple { text-wrap: balance; }
+        .er { font-variant: small-caps; }
+        .aufzaehlung { clear: both; margin: 18px 0 18px 22%; font-style: italic; }
+        .schluss { margin-left: 11%; }
+        .himmel { color: var(--rot); }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">HerbstTrauer</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">W</span>as, wenn <span class="er">Er</span> uns
+
+                    <div class="aufzaehlung">
+                        <div>alle verpassten Chancen</div>
+                        <div>alle zerplatzten Träume</div>
+                        <div>alle verglühten Hoffnungen</div>
+                    </div>
+
+                    <div class="schluss">er<b>leben</b> lässt. <span class="himmel">#Himmel</span></div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild -->
+                <img src="../bilder/hebebruecke.jpg" alt="Tiefe Sonne über einer hochgeklappten Brücke, daneben ein dunkler Baum, darüber zarte Wolken" class="promenade-img">
+
+                <!-- Frage -->
+                <div class="text-purple">Und? Was wäre, wenn man nichts&nbsp;verpasst?</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
