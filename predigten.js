@@ -48,6 +48,7 @@ const predigten = [
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "Wenn die Stimmung um(sich)schlägt...", link: "sonntage/kipppunktwoche.html" },
     { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "Lebensmittel & Luxus beieinander", link: "sonntage/gruendonnerstag.html" },
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "Mit Kreuzschmerzen im Herzen...", link: "sonntage/kreuzschmerzen.html" },
+    { datum: "2027-03-27", titel: "Karsamstag",                     vorschau: "Jeden Abend legen wir uns schlafen...", link: "sonntage/karsamstag.html" },
 
     // --- Ostern bis Pfingsten ---
     { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "Lass alle Hoffnung mitfahren", link: "sonntage/ostern.html" },
