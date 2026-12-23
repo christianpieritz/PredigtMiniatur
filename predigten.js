@@ -66,7 +66,7 @@ const predigten = [
 
     // --- Trinitatiszeit ---
     { datum: "2027-05-23", titel: "Trinitatis",                     vorschau: "", link: "" },
-    { datum: "2027-05-30", titel: "1. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-05-30", titel: "1. Sonntag n. Trinitatis",       vorschau: "Wenn ich mich mühe, dann muss es doch gelingen?", link: "sonntage/wenn.html" },
     { datum: "2027-06-06", titel: "2. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-13", titel: "3. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-20", titel: "4. Sonntag n. Trinitatis",       vorschau: "", link: "" },
