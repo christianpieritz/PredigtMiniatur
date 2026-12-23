@@ -82,8 +82,10 @@
         .predigt h2 {
             margin: 5px 0;
             color: var(--rot);
-            font-size: 17px;
+            font-size: clamp(18px, 5.5vw, 22px);
+            line-height: 1.3;
             text-transform: uppercase;
+            overflow-wrap: break-word;
         }
 
         .knopf {
@@ -240,8 +242,17 @@
         // Aus 2027-01-06 wird 06.01.2027
         const [jahr, monat, tag] = aktuell.datum.split("-");
 
-        document.getElementById("datum").textContent = "Sonn- / Feiertag, " + tag + "." + monat + "." + jahr;
-        document.getElementById("titel").textContent = aktuell.titel;
+        // Groß steht das Stichwort, klein darüber der Sonn- oder Feiertag mit Datum.
+        // Heißen beide gleich, zum Beispiel Epiphanias, steht darüber nur das Datum.
+        const ueberschrift = aktuell.stichwort || aktuell.titel;
+        let zeile = tag + "." + monat + "." + jahr;
+
+        if (ueberschrift !== aktuell.titel) {
+            zeile = aktuell.titel + ", " + zeile;
+        }
+
+        document.getElementById("datum").textContent = zeile;
+        document.getElementById("titel").textContent = ueberschrift;
         document.getElementById("vorschau").textContent = aktuell.vorschau;
         document.getElementById("link").href = aktuell.link;
     </script>

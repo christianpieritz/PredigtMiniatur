@@ -15,7 +15,7 @@ const predigtenZeigen = "nein";
 // Die Startseite überspringt diese Tage.
 //
 // Neue Predigt:   vorschau und link ausfüllen, zum Beispiel link: "sonntage/ostern.html"
-//                 stichwort ist der Name auf der Übersichtsseite alles.html.
+//                 stichwort ist der Name auf der Startseite und auf der Übersichtsseite alles.html.
 //                 Sobald ein link da ist, erscheint die Predigt dort von selbst.
 //
 // Neues Jahr:     nur das Datum ändern, alles andere bleibt.
