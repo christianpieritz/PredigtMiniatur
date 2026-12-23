@@ -107,7 +107,7 @@ const predigten = [
     { datum: "2027-11-21", titel: "Ewigkeitssonntag",               stichwort: "Totensonntag",               vorschau: "Gott hat keine Zeit, nur Zeit für uns...", link: "sonntage/ewigkeitssonntag.html" },
 
     // --- Advent und Weihnachten ---
-    { datum: "2027-11-28", titel: "1. Advent",                      stichwort: "Advent",                     vorschau: "", link: "" },
+    { datum: "2027-11-28", titel: "1. Advent",                      stichwort: "Advent",                     vorschau: "Schwanger gehen mit Gott...", link: "sonntage/advent.html" },
     { datum: "2027-12-05", titel: "2. Advent",                      stichwort: "VerheißungsPsalm",           vorschau: "", link: "" },
     { datum: "2027-12-06", titel: "Nikolaus",                       stichwort: "Nikolaus",                   vorschau: "In den Schuhen steckt, was Freude macht", link: "sonntage/nikolaus.html" },
     { datum: "2027-12-12", titel: "3. Advent",                      stichwort: "Ankunft als Niederkunft",    vorschau: "", link: "" },
