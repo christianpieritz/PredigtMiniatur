@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Wider die Segensdemenz</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: weiße Schrift auf dem Bild -->
+    <style>
+        /* Rahmen: hält das Bild und die Schrift darauf zusammen */
+        .bild-mit-liste {
+            position: relative;
+            width: 100%;
+            color: white;
+            font-size: clamp(17px, 5vw, 21px);
+            letter-spacing: 0.02em;
+            line-height: 1.5;
+            text-shadow: 0 1px 4px black;
+        }
+
+        /* Drei leere Punkte, oben links auf dem Bild */
+        .leere-liste {
+            position: absolute;
+            top: 7%;
+            left: 12%;
+            line-height: 2.7;
+        }
+
+        /* Schlussgedanke, unten rechts auf dem Bild.
+           Der Verlauf dunkelt die Muscheln ab, damit die Schrift lesbar bleibt. */
+        .schlussgedanke {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            padding: 40px 6% 6%;
+            border-radius: 4px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.6) 45%);
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Wider die Segensdemenz</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Bibelvers -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">D</span>anken kommt von <i>›denken‹</i>.<br>Gedenke deiner Segnungen.
+                    <span class="highlight-yellow">Gedenke, Herr, an deine Barmherzigkeit und an deine Güte, die von Ewigkeit her gewesen sind.<br>(Psalm 25,6)</span>
+                    Mach dir eine Liste guter Taten:<br><b>Gottes guter Taten an dir.</b>
+                </div>
+            </div>
+
+            <!-- Bild mit leerer Liste zum Weiterdenken -->
+            <div class="bild-mit-liste">
+                <img src="../bilder/muschelwasser.jpg" alt="Flache Wellen laufen auf einen Strand voller kleiner Muscheln, darüber blauer Himmel mit Wolken" class="promenade-img">
+                <ul class="leere-liste">
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+                <div class="schlussgedanke">Mutig und zuversichtlich machen<br>dich die richtigen Erinnerungen,<br>ängstlich die falschen.</div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Frage -->
+                <div class="text-purple">Und? Hast du alle guten Taten Gottes beisammen?</div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Sei ganz getrost!</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>

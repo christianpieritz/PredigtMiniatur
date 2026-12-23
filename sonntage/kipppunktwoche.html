@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Kipp•punkt•woche</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Überschrift in einer Zeile, heller Text auf dunklem Holz -->
+    <style>
+        .title {
+            font-size: clamp(18px, 6vw, 26px);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        .holz {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            aspect-ratio: 1200 / 1140;
+            border-radius: 4px;
+            background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("../bilder/klingel.jpg") center / cover;
+            color: white;
+            font-size: clamp(19px, 5.6vw, 24px);
+            letter-spacing: 0.02em;
+            line-height: 1.7;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Kipp•punkt•woche</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Bibelvers -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">K</span>ipppunkte:<br>Politik, Klima, Vertrauen:<br>Wenn die Stimmung um(sich)schlägt.
+                    <span class="highlight-yellow">Jesus: Auf dem roten Teppich, wie ein Lamm zur Schlachtbank geführt. <i>Gelobt sei, der da kommt im Namen des Herrn – Kreuzige ihn!</i><br>(Joh 12,13; 19,15)</span>
+                    Man kann zu beiden Seiten vom Pferd kippen. Auch vornüber und hinten runterfallen. – Mit Fallgefahr auf allen Seiten sitzt man nicht mehr sicher im Sattel des Lebens. Zittert und zagt auf Messers Schneide.
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Text auf dem Holz -->
+                <div class="holz">
+                    <p>Mit Gott<br>kann man auch<br>nach <i>oben</i> vom Pferd fallen.</p>
+                </div>
+
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Frage -->
+                <div class="text-purple" style="margin-top: 0;">Und? Wo bist du ein Fähnchen im Wind?</div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Kipppunktwoche –<br>mit Vertrauen.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
