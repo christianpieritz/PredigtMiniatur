@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Trinitätsrechner</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Überschrift in einer Zeile, Rechnungen ohne Umbruch -->
+    <style>
+        .title {
+            font-size: clamp(18px, 6vw, 26px);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        .rechnung { white-space: nowrap; }
+
+        sup { font-size: 0.65em; line-height: 0; }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Trinitätsrechner</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Lutherzitat -->
+            <div class="content-blocks">
+                <div class="text-blue" style="text-align: left;">
+                    <span class="initiale">G</span>ott = Vater + Sohn<br>+ Heiliger Geist.<br><b class="rechnung">1 + 1 + 1 = 1</b><br>So rechnet man christlich!
+                    <span class="highlight-yellow" style="clear: both;">M. Luther fragte einmal: ›Wie geht das zu?‹ und antwortete selbst: ›Ist unaussprechlich.‹ Selbst Engel können sich nur darüber wundern.</span>
+                    1 Vater + 1 Sohn + 1 Heiliger Geist <span class="rechnung">= 1 Gott</span> geht nicht in unseren Rechnungen auf.
+                </div>
+
+                <div class="text-purple"><i>Aber:</i></div>
+
+                <div class="text-blue" style="text-align: left;">
+                    Mit zwei Dimensionen wäre alles nur lang und breit.
+                    Mit drei Dimensionen können Dinge auch hoch sein.
+                    Manches ist uns zu hoch.
+                </div>
+
+                <div class="text-blue" style="margin-top: 18px; text-align: left;">
+                    So gibt es im Himmel eine weitere Dimension.
+                    Da sind Dinge nicht nur hoch &amp; breit &amp; lang, sondern auch himmlisch.
+                    Vater + Sohn + Heiliger Geist sind da vielleicht wie
+                    <i class="rechnung">1 · 1 · 1 = 1</i> oder <span class="rechnung">1<sup>3</sup> = <b>1</b></span>.
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild -->
+                <img src="../bilder/steine.jpg" alt="Mauer aus Feldsteinen: große und kleine, rote und graue Steine, von hellen Fugen zusammengehalten" class="promenade-img">
+
+                <!-- Frage -->
+                <div class="text-purple">Und? Hast du dich schon mal kräftig verrechnet?</div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Bleib offen für die<br>himmlische Dimension.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
