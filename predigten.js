@@ -61,7 +61,7 @@ const predigten = [
     { datum: "2027-05-02", titel: "Rogate",                         vorschau: "", link: "" },
     { datum: "2027-05-06", titel: "Christi Himmelfahrt",            vorschau: "", link: "" },
     { datum: "2027-05-09", titel: "Exaudi",                         vorschau: "", link: "" },
-    { datum: "2027-05-16", titel: "Pfingstsonntag",                 vorschau: "", link: "" },
+    { datum: "2027-05-16", titel: "Pfingstsonntag",                 vorschau: "Ein himmlisches Update für alle...", link: "sonntage/pfingsten.html" },
     { datum: "2027-05-17", titel: "Pfingstmontag",                  vorschau: "", link: "" },
 
     // --- Trinitatiszeit ---
