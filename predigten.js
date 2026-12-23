@@ -55,7 +55,7 @@ const predigten = [
     { datum: "2027-03-29", titel: "Ostermontag",                    vorschau: "Wie kommt das Laub aus dem Holz?", link: "sonntage/laub.html" },
     { datum: "2027-04-04", titel: "Quasimodogeniti",                vorschau: "Sätze, da geht der Himmel über uns auf...", link: "sonntage/wohlgefallen.html" },
     { datum: "2027-04-11", titel: "Miserikordias Domini",           vorschau: "", link: "" },
-    { datum: "2027-04-18", titel: "Jubilate",                       vorschau: "", link: "" },
+    { datum: "2027-04-18", titel: "Jubilate",                       vorschau: "Je oller – je doller!", link: "sonntage/jeundje.html" },
     { datum: "2027-04-25", titel: "Kantate",                        vorschau: "", link: "" },
     { datum: "2027-05-01", titel: "Tag der Arbeit",                 vorschau: "Lebst du, um zu arbeiten?", link: "sonntage/keinezeit.html" },
     { datum: "2027-05-02", titel: "Rogate",                         vorschau: "", link: "" },
