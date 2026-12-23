@@ -106,11 +106,11 @@ const predigten = [
     { datum: "2027-12-31", titel: "Altjahrsabend",                  vorschau: "Was war? Was bleibt?", link: "sonntage/silvester.html" },
 
     // --- Kommen 2027 nicht vor, hier steht das nächste Mal ---
-    { datum: "2028-02-06", titel: "4. Sonntag v. der Passionszeit", vorschau: "", link: "" },
+    { datum: "2028-02-06", titel: "4. Sonntag v. der Passionszeit", vorschau: "Den Seinen gibt’s der Herr im Schlaf!?", link: "sonntage/schlaflos.html" },
     { datum: "2028-02-13", titel: "Septuagesimä",                   vorschau: "", link: "" },
     { datum: "2028-02-20", titel: "Sexagesimä",                     vorschau: "", link: "" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2029-12-30", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
-    { datum: "2030-02-03", titel: "5. Sonntag v. der Passionszeit", vorschau: "", link: "" },
+    { datum: "2030-02-03", titel: "5. Sonntag v. der Passionszeit", vorschau: "Ein Gebet für die Aufgeblasenen", link: "sonntage/gebetsparodie.html" },
     { datum: "2035-11-04", titel: "24. Sonntag n. Trinitatis",      vorschau: "", link: "" },
 ];
