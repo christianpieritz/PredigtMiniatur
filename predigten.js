@@ -98,7 +98,7 @@ const predigten = [
     { datum: "2027-10-24", titel: "22. Sonntag n. Trinitatis",      stichwort: "Einsam",                     vorschau: "Wie eine Schildkröte im Panzer...", link: "sonntage/einsam.html" },
     { datum: "2027-10-31", titel: "23. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2035-11-04", titel: "24. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
-    { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "", link: "" },
+    { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "Nicht verzagt sein...", link: "sonntage/reformationstag.html" },
 
     // --- Ende des Kirchenjahres ---
     { datum: "2027-11-07", titel: "Drittletzter Sonntag",           stichwort: "Segen",                      vorschau: "Aufgespannt zwischen Himmel und Erde...", link: "sonntage/segen.html" },
