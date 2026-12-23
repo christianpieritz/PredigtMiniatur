@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Barmherzig</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Text in Herzform auf Rosa, wie im Buch.
+         Alle Maße hängen an der Schriftgröße, darum bleibt das Herz auf jedem Bildschirm gleich. -->
+    <style>
+        .title {
+            font-size: clamp(22px, 7vw, 30px);
+            letter-spacing: 0.15em;
+        }
+
+        .herz {
+            width: 19.6em;
+            height: 19.6em;
+            margin: 24px 0 0 50%;
+            padding-top: 3.7em;
+            transform: translateX(-50%);
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='%23F8BDD0' d='M50 16C55 5 65 0 75 0C90 0 100 12 100 30C100 62 72 82 50 100C28 82 0 62 0 30C0 12 10 0 25 0C35 0 45 5 50 16Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+            color: var(--tiefblau);
+            font-size: clamp(14px, 4.5vw, 20.5px);
+            font-weight: 500;
+            letter-spacing: 0;
+            line-height: 1.36;
+            text-align: center;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Barmherzig</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Bibelvers -->
+            <div class="content-blocks">
+                <div class="text-blue" style="text-align: left;">
+                    <span class="initiale">W</span>ie der Vater, so der Sohn – so auch die Gotteskinder: Seid barmherzig!
+                    <span class="highlight-yellow" style="clear: both;">Jesus Christus spricht: Seid barmherzig, wie auch euer Vater barmherzig ist!<br>(Lukas 6,36)</span>
+                </div>
+
+                <!-- Text in Herzform: Die Zeilenumbrüche sind fest gesetzt, damit er ins Herz passt -->
+                <div class="herz">
+                    Barmherzig ist wie warmherzig.<br>
+                    Ein kaltes Herz aus Stein schlägt<br>
+                    für niemanden. Ein barmherziges<br>
+                    warmherziges Herz schlägt heiß<br>
+                    für die Menschen in unserem Leben<br>
+                    mit lauter Er<i>barm</i>en. Zum Kyrie<br>
+                    Eleison – Gott erbarme dich –<br>
+                    gehört: Menschen,<br>
+                    erbarmt euch<br>
+                    einander.
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild: Kennzeichen, Person am Steuer, Datum und Ort sind unkenntlich gemacht -->
+                <img src="../bilder/blitzer.jpg" alt="Blitzerfoto: ein weißes Auto auf der Landstraße, 66 km/h bei erlaubten 50" class="promenade-img">
+
+                <!-- Frage -->
+                <div class="text-purple">Und? Wie herzerwärmend bist du so?</div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Sei ein barmherziges und warmherziges Kind&nbsp;Gottes.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
