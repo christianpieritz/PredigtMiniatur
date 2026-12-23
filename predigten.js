@@ -48,6 +48,7 @@ const predigten = [
     { datum: "2027-03-21", titel: "Palmsonntag",                    vorschau: "Wenn die Stimmung um(sich)schlägt...", link: "sonntage/kipppunktwoche.html" },
     { datum: "2027-03-25", titel: "Gründonnerstag",                 vorschau: "Lebensmittel & Luxus beieinander", link: "sonntage/gruendonnerstag.html" },
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "Mit Kreuzschmerzen im Herzen...", link: "sonntage/kreuzschmerzen.html" },
+    { datum: "2027-03-27", titel: "Karsamstag",                     vorschau: "Jeden Abend legen wir uns schlafen...", link: "sonntage/karsamstag.html" },
 
     // --- Ostern bis Pfingsten ---
     { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "Lass alle Hoffnung mitfahren", link: "sonntage/ostern.html" },
@@ -98,6 +99,7 @@ const predigten = [
     // --- Advent und Weihnachten ---
     { datum: "2027-11-28", titel: "1. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-05", titel: "2. Advent",                      vorschau: "", link: "" },
+    { datum: "2027-12-06", titel: "Nikolaus",                       vorschau: "In den Schuhen steckt, was Freude macht", link: "sonntage/nikolaus.html" },
     { datum: "2027-12-12", titel: "3. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-19", titel: "4. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-24", titel: "Heiligabend",                    vorschau: "Auf Knien, auf Augenhöhe", link: "sonntage/mitmenschlichkeit.html" },
@@ -107,8 +109,8 @@ const predigten = [
 
     // --- Kommen 2027 nicht vor, hier steht das nächste Mal ---
     { datum: "2028-02-06", titel: "4. Sonntag v. der Passionszeit", vorschau: "Den Seinen gibt’s der Herr im Schlaf!?", link: "sonntage/schlaflos.html" },
-    { datum: "2028-02-13", titel: "Septuagesimä",                   vorschau: "", link: "" },
-    { datum: "2028-02-20", titel: "Sexagesimä",                     vorschau: "", link: "" },
+    { datum: "2028-02-13", titel: "Septuagesimä",                   vorschau: "Können wir noch gönnen?", link: "sonntage/scheel.html" },
+    { datum: "2028-02-20", titel: "Sexagesimä",                     vorschau: "Sei kein Durchschnitt...", link: "sonntage/mittelmass.html" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2029-12-30", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
     { datum: "2030-02-03", titel: "5. Sonntag v. der Passionszeit", vorschau: "", link: "" },
