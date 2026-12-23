@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Ostern in Noten</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Notenbild und Abspielknopf -->
+    <style>
+        .title { letter-spacing: 0.12em; text-wrap: balance; }
+        .noten { display: block; width: 100%; height: auto; }
+        .ton { display: block; width: 100%; margin-top: 30px; }
+        .highlight-yellow { margin: 30px 0 0; }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Ostern in Noten</h1>
+
+            <!-- Notenbild, Ton und Quellen der beiden Lieder -->
+            <div class="content-blocks">
+                <img src="../bilder/osternoten.svg" alt="Notenbild. Zuerst: „Christe, du Lamm Gottes, der du trägst die Sünd“. Dann bricht der Gesang ab, einzelne Töne und Pausen folgen, darunter schlägt eine Herzlinie zweimal aus und wird flach. Danach: „Halleluja, Halleluja, Halleluja, Halleluja, gelobt sei Christus, Marien Sohn“." width="984" height="1942" class="noten">
+
+                <!-- Ton: lädt erst beim Antippen -->
+                <audio controls preload="none" src="osternnoten.m4a" class="ton" aria-label="Ostern in Noten anhören"></audio>
+
+                <span class="highlight-yellow">(Christe, du Lamm Gottes, EG&nbsp;190.2; Wir wollen alle fröhlich sein, EG&nbsp;100)</span>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
