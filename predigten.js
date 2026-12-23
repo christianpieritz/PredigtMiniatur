@@ -93,7 +93,7 @@ const predigten = [
     { datum: "2027-09-26", titel: "18. Sonntag n. Trinitatis",      stichwort: "Gebote",                     vorschau: "", link: "" },
     { datum: "2027-10-03", titel: "Erntedank",                      stichwort: "Erntedank",                  vorschau: "", link: "" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
-    { datum: "2027-10-10", titel: "20. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
+    { datum: "2027-10-10", titel: "20. Sonntag n. Trinitatis",      stichwort: "Poesie des Alters",          vorschau: "", link: "" },
     { datum: "2027-10-17", titel: "21. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2027-10-24", titel: "22. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2027-10-31", titel: "23. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
@@ -101,7 +101,7 @@ const predigten = [
     { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "", link: "" },
 
     // --- Ende des Kirchenjahres ---
-    { datum: "2027-11-07", titel: "Drittletzter Sonntag",           stichwort: "Poesie des Alters",          vorschau: "", link: "" },
+    { datum: "2027-11-07", titel: "Drittletzter Sonntag",           stichwort: "Segen",                      vorschau: "", link: "" },
     { datum: "2027-11-14", titel: "Vorletzter Sonntag",             stichwort: "Gottes Gericht",             vorschau: "", link: "" },
     { datum: "2027-11-17", titel: "Buß- und Bettag",                stichwort: "Buß- & Bettag",              vorschau: "", link: "" },
     { datum: "2027-11-21", titel: "Ewigkeitssonntag",               stichwort: "Totensonntag",               vorschau: "", link: "" },
