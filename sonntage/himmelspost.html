@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Himmelspost</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: kleine Zahlen und Bibelstellen -->
+    <style>
+        sup {
+            font-size: 0.6em;
+            line-height: 0;
+        }
+
+        .bibelstellen {
+            font-size: clamp(14px, 4vw, 16px);
+            line-height: 1.6;
+        }
+
+        /* Zahl und Bibelstelle bleiben in einer Zeile */
+        .bibelstellen span {
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Himmelspost</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben, die Zahlen gehören zu den Bibelstellen darunter -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">M</span>ein Kind, ›bevor ich dich im Mutterleib geformt habe, kannte ich dich. Bevor du von deiner Mutter geboren wurdest, warst du schon heilig für mich.‹<sup>1</sup>
+                    ›Ich schuf dich als mein Ebenbild.‹<sup>2</sup>
+                    ›Ich habe dich bei deinem Namen gerufen; du bist mein!‹<sup>3</sup>
+                    ›Siehe, ich bin mit dir, ich behüte dich, wohin du auch gehst.‹<sup>4</sup>
+                    Darum: ›Sei getrost und unverzagt. Fürchte dich nicht und schrecke vor nichts zurück!‹<sup>5</sup>
+                    Denn auch ›Du bist mein geliebtes Kind, an dir habe ich Wohlgefallen.‹<sup>6</sup>
+                    ›So fürchte dich nun nicht, denn ich bin bei dir.‹<sup>7</sup>
+                    ›Du bist teuer in meinen Augen und herrlich, weil ich dich lieb habe.‹<sup>8</sup>
+                    Ich, dein Gott, werde dich durch das Leben tragen ›wie ein Mann seinen Sohn trägt,‹<sup>9</sup> – ›ich will dich tragen, bis du alt und grau bist‹<sup>10</sup> und darüber hinaus noch deine Seele erquicken.<sup>11</sup>
+                </div>
+
+                <!-- Bibelstellen -->
+                <div class="highlight-yellow bibelstellen">
+                    (<span><sup>1</sup> Jeremia 1,5 |</span>
+                    <span><sup>2</sup> 1. Mose 1,27 |</span>
+                    <span><sup>3</sup> Jesaja 43,1 |</span>
+                    <span><sup>4</sup> 1. Mose 28,15 |</span>
+                    <span><sup>5</sup> Josua 1,9 |</span>
+                    <span><sup>6</sup> Markus 1,11 und Römer 8 |</span>
+                    <span><sup>7</sup> Jesaja 43,5 |</span>
+                    <span><sup>8</sup> Jesaja 43,4 |</span>
+                    <span><sup>9</sup> 5. Mose 1,31 |</span>
+                    <span><sup>10</sup> Jesaja 46,4 |</span>
+                    <span><sup>11</sup> Psalm 23,3</span>)
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild -->
+                <img src="../bilder/moewe.jpg" alt="Eine Möwe segelt mit ausgebreiteten Flügeln durch den wolkenlosen blauen Himmel" class="promenade-img">
+
+                <!-- Frage -->
+                <div class="text-red-caps" style="margin-top: 20px;">Und? Was sagst du dazu?</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
