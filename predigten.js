@@ -111,6 +111,6 @@ const predigten = [
     { datum: "2028-02-20", titel: "Sexagesimä",                     vorschau: "", link: "" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2029-12-30", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
-    { datum: "2030-02-03", titel: "5. Sonntag v. der Passionszeit", vorschau: "Ein Gebet für die Aufgeblasenen", link: "sonntage/gebetsparodie.html" },
+    { datum: "2030-02-03", titel: "5. Sonntag v. der Passionszeit", vorschau: "", link: "" },
     { datum: "2035-11-04", titel: "24. Sonntag n. Trinitatis",      vorschau: "", link: "" },
 ];
