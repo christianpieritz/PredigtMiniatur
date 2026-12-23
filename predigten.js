@@ -100,11 +100,11 @@ const predigten = [
     { datum: "2027-12-05", titel: "2. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-12", titel: "3. Advent",                      vorschau: "", link: "" },
     { datum: "2027-12-19", titel: "4. Advent",                      vorschau: "", link: "" },
-    { datum: "2026-12-24", titel: "Heiligabend",                    vorschau: "Auf Knien, auf Augenhöhe", link: "sonntage/mitmenschlichkeit.html" },
-    { datum: "2026-12-25", titel: "1. Weihnachtstag",               vorschau: "Mein Töchterchen geht zur KinderKrippe...", link: "sonntage/krippe.html" },
-    { datum: "2026-12-26", titel: "2. Weihnachtstag",               vorschau: "Ochs und Esel im erbärmlichen Stall...", link: "sonntage/kippbild.html" },
-    { datum: "2026-12-27", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
-    { datum: "2026-12-31", titel: "Altjahrsabend",                  vorschau: "Was war? Was bleibt?", link: "sonntage/silvester.html" },
+    { datum: "2027-12-24", titel: "Heiligabend",                    vorschau: "Auf Knien, auf Augenhöhe", link: "sonntage/mitmenschlichkeit.html" },
+    { datum: "2027-12-25", titel: "1. Weihnachtstag",               vorschau: "Mein Töchterchen geht zur KinderKrippe...", link: "sonntage/krippe.html" },
+    { datum: "2027-12-26", titel: "2. Weihnachtstag",               vorschau: "Ochs und Esel im erbärmlichen Stall...", link: "sonntage/kippbild.html" },
+    { datum: "2027-12-27", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
+    { datum: "2027-12-31", titel: "Altjahrsabend",                  vorschau: "Was war? Was bleibt?", link: "sonntage/silvester.html" },
 
     // --- Kommen 2027 nicht vor, hier steht das nächste Mal ---
     { datum: "2028-02-06", titel: "4. Sonntag v. der Passionszeit", vorschau: "", link: "" },
