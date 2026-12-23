@@ -96,7 +96,7 @@ const predigten = [
     { datum: "2027-10-10", titel: "20. Sonntag n. Trinitatis",      stichwort: "Poesie des Alters",          vorschau: "Wenn der Mandelbaum blüht...", link: "sonntage/poesiedesalters.html" },
     { datum: "2027-10-17", titel: "21. Sonntag n. Trinitatis",      stichwort: "Gott bekriegt den Krieg",    vorschau: "Schwerter zu Pflugscharen – oder umgekehrt?", link: "sonntage/krieg.html" },
     { datum: "2027-10-24", titel: "22. Sonntag n. Trinitatis",      stichwort: "Einsam",                     vorschau: "Wie eine Schildkröte im Panzer...", link: "sonntage/einsam.html" },
-    { datum: "2027-10-31", titel: "23. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
+    { datum: "2029-11-04", titel: "23. Sonntag n. Trinitatis",      stichwort: "Psalm 2",                    vorschau: "Der im Himmel wohnt, lacht darüber...", link: "sonntage/psalm2.html" },
     { datum: "2035-11-04", titel: "24. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "Nicht verzagt sein...", link: "sonntage/reformationstag.html" },
 
