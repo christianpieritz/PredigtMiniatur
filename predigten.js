@@ -108,9 +108,9 @@ const predigten = [
 
     // --- Advent und Weihnachten ---
     { datum: "2027-11-28", titel: "1. Advent",                      stichwort: "Advent",                     vorschau: "Schwanger gehen mit Gott...", link: "sonntage/advent.html" },
-    { datum: "2027-12-05", titel: "2. Advent",                      stichwort: "VerheißungsPsalm",           vorschau: "", link: "" },
+    { datum: "2027-12-05", titel: "2. Advent",                      stichwort: "Ankunft als Niederkunft",    vorschau: "Wem gibst du die Macht über dein Leben?", link: "sonntage/niederkunft.html" },
     { datum: "2027-12-06", titel: "Nikolaus",                       stichwort: "Nikolaus",                   vorschau: "In den Schuhen steckt, was Freude macht", link: "sonntage/nikolaus.html" },
-    { datum: "2027-12-12", titel: "3. Advent",                      stichwort: "Ankunft als Niederkunft",    vorschau: "", link: "" },
+    { datum: "2027-12-12", titel: "3. Advent",                      stichwort: "VerheißungsPsalm",           vorschau: "", link: "" },
     { datum: "2027-12-19", titel: "4. Advent",                      stichwort: "4. Advent",                  vorschau: "", link: "" },
     { datum: "2027-12-24", titel: "Heiligabend",                    stichwort: "MitMenschlichkeit",          vorschau: "Auf Knien, auf Augenhöhe", link: "sonntage/mitmenschlichkeit.html" },
     { datum: "2027-12-25", titel: "1. Weihnachtstag",               stichwort: "Krippe",                     vorschau: "Mein Töchterchen geht zur KinderKrippe...", link: "sonntage/krippe.html" },
