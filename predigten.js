@@ -101,7 +101,7 @@ const predigten = [
     { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "", link: "" },
 
     // --- Ende des Kirchenjahres ---
-    { datum: "2027-11-07", titel: "Drittletzter Sonntag",           stichwort: "Segen",                      vorschau: "", link: "" },
+    { datum: "2027-11-07", titel: "Drittletzter Sonntag",           stichwort: "Segen",                      vorschau: "Aufgespannt zwischen Himmel und Erde...", link: "sonntage/segen.html" },
     { datum: "2027-11-14", titel: "Vorletzter Sonntag",             stichwort: "Gottes Gericht",             vorschau: "", link: "" },
     { datum: "2027-11-17", titel: "Buß- und Bettag",                stichwort: "Buß- & Bettag",              vorschau: "", link: "" },
     { datum: "2027-11-21", titel: "Ewigkeitssonntag",               stichwort: "Totensonntag",               vorschau: "", link: "" },
