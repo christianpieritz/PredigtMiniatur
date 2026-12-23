@@ -95,7 +95,7 @@ const predigten = [
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2027-10-10", titel: "20. Sonntag n. Trinitatis",      stichwort: "Poesie des Alters",          vorschau: "", link: "" },
     { datum: "2027-10-17", titel: "21. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
-    { datum: "2027-10-24", titel: "22. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
+    { datum: "2027-10-24", titel: "22. Sonntag n. Trinitatis",      stichwort: "Einsam",                     vorschau: "Wie eine Schildkröte im Panzer...", link: "sonntage/einsam.html" },
     { datum: "2027-10-31", titel: "23. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2035-11-04", titel: "24. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
     { datum: "2027-10-31", titel: "Reformationstag",                stichwort: "Reformationstag",            vorschau: "", link: "" },
