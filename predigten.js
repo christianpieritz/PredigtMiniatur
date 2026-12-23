@@ -82,7 +82,7 @@ const predigten = [
     { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       stichwort: "An den Brüsten des Trostes", vorschau: "Wenn es gut läuft, läuft es über...", link: "sonntage/trost.html" },
     { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       stichwort: "Der Leibhaftige",            vorschau: "Geht der ›Leibhaftige‹ um in der Welt?", link: "sonntage/leibhaftige.html" },
     { datum: "2027-07-25", titel: "9. Sonntag n. Trinitatis",       stichwort: "Menschheitsglaube",          vorschau: "", link: "" },
-    { datum: "2027-08-01", titel: "10. Sonntag n. Trinitatis",      stichwort: "",                           vorschau: "", link: "" },
+    { datum: "2027-08-01", titel: "10. Sonntag n. Trinitatis",      stichwort: "Psalm 117",                  vorschau: "Der kürzeste Psalm der Bibel...", link: "sonntage/psalm117.html" },
     { datum: "2027-08-08", titel: "11. Sonntag n. Trinitatis",      stichwort: "Unter uns",                  vorschau: "", link: "" },
     { datum: "2027-08-15", titel: "12. Sonntag n. Trinitatis",      stichwort: "Springende Kälber",          vorschau: "", link: "" },
     { datum: "2027-08-22", titel: "13. Sonntag n. Trinitatis",      stichwort: "Sinnliches Bußgebet",        vorschau: "", link: "" },
