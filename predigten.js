@@ -107,7 +107,7 @@ const predigten = [
 
     // --- Kommen 2027 nicht vor, hier steht das nächste Mal ---
     { datum: "2028-02-06", titel: "4. Sonntag v. der Passionszeit", vorschau: "", link: "" },
-    { datum: "2028-02-13", titel: "Septuagesimä",                   vorschau: "", link: "" },
+    { datum: "2028-02-13", titel: "Septuagesimä",                   vorschau: "Können wir noch gönnen?", link: "sonntage/scheel.html" },
     { datum: "2028-02-20", titel: "Sexagesimä",                     vorschau: "", link: "" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2029-12-30", titel: "1. Sonntag n. dem Christfest",   vorschau: "Stroh zu Gold spinnen...", link: "sonntage/strohstern.html" },
