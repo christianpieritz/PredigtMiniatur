@@ -50,8 +50,8 @@ const predigten = [
     { datum: "2027-03-26", titel: "Karfreitag",                     vorschau: "Mit Kreuzschmerzen im Herzen...", link: "sonntage/kreuzschmerzen.html" },
 
     // --- Ostern bis Pfingsten ---
-    { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "", link: "" },
-    { datum: "2027-03-29", titel: "Ostermontag",                    vorschau: "", link: "" },
+    { datum: "2027-03-28", titel: "Ostersonntag",                   vorschau: "Lass alle Hoffnung mitfahren", link: "sonntage/ostern.html" },
+    { datum: "2027-03-29", titel: "Ostermontag",                    vorschau: "Wie kommt das Laub aus dem Holz?", link: "sonntage/laub.html" },
     { datum: "2027-04-04", titel: "Quasimodogeniti",                vorschau: "", link: "" },
     { datum: "2027-04-11", titel: "Miserikordias Domini",           vorschau: "", link: "" },
     { datum: "2027-04-18", titel: "Jubilate",                       vorschau: "", link: "" },
