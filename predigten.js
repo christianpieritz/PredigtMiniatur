@@ -70,7 +70,7 @@ const predigten = [
     { datum: "2027-06-06", titel: "2. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-13", titel: "3. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-20", titel: "4. Sonntag n. Trinitatis",       vorschau: "", link: "" },
-    { datum: "2027-06-27", titel: "5. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-06-27", titel: "5. Sonntag n. Trinitatis",       vorschau: "Weltfremd – oder Gottes fröhlicher Schalk?", link: "sonntage/weltfremd.html" },
     { datum: "2027-07-04", titel: "6. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       vorschau: "", link: "" },
