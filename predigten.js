@@ -72,7 +72,7 @@ const predigten = [
     { datum: "2027-06-20", titel: "4. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-27", titel: "5. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-04", titel: "6. Sonntag n. Trinitatis",       vorschau: "", link: "" },
-    { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       vorschau: "Wenn es gut läuft, läuft es über...", link: "sonntage/trost.html" },
     { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-25", titel: "9. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-08-01", titel: "10. Sonntag n. Trinitatis",      vorschau: "", link: "" },
