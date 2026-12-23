@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Auge um Auge</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Text in Herzform auf dem Bild -->
+    <style>
+        /* Rahmen: hält das Bild und das Herz darauf zusammen */
+        .bild-mit-herz {
+            position: relative;
+            width: 100%;
+        }
+
+        /* Das Herz liegt über dem ganzen Bild und wächst mit ihm */
+        .herz {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            font-size: 22px;
+            letter-spacing: 0.02em;
+            text-anchor: middle;
+        }
+
+        .herz path {
+            fill: var(--hintergrund);
+        }
+
+        .herz text {
+            fill: var(--tiefblau);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Auge um Auge</h1>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Bibelstelle -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale">F</span>austrecht gilt nicht mehr. ›Nur‹ noch Auge um Auge, Zahn um Zahn – nicht mehr und nicht darüber hinaus.
+                    <span class="highlight-yellow">(2. Mose 21,24)</span>
+                </div>
+            </div>
+
+            <!-- Bild mit Text in Herzform: jede Zeile ist ein eigenes <text>, y ist ihre Höhe im Bild -->
+            <div class="bild-mit-herz">
+                <img src="../bilder/mosaik.jpg" alt="Mosaikboden aus hellen Marmorplatten und kleinen bunten Steinen" class="promenade-img">
+                <svg class="herz" viewBox="0 0 400 480">
+                    <path d="M200 120 C180 70 140 50 100 50 C50 50 14 90 14 150 C14 270 130 350 200 435 C270 350 386 270 386 150 C386 90 350 50 300 50 C260 50 220 70 200 120 Z"/>
+                    <text x="200" y="155">Aber das gute Leben braucht mehr</text>
+                    <text x="200" y="186">als ›Auge um Auge‹. Es braucht</text>
+                    <text x="200" y="217">Auge <tspan font-style="italic">in</tspan> Auge. Auf Augenhöhe</text>
+                    <text x="200" y="248">keine lebendige Seele</text>
+                    <text x="200" y="279">geringer zu schätzen</text>
+                    <text x="200" y="310">als die andere</text>
+                    <text x="200" y="341">oder die</text>
+                    <text x="200" y="372">eigene.</text>
+                </svg>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Auf Augenhöhe kommt man, wenn man auf die Knie geht.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
