@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Name im Browser-Tab -->
+    <title>Buß- &amp; Bettag</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../stil.css">
+
+    <!-- Nur für diese Seite: Kreuz und Fleck zum Ausprobieren -->
+    <style>
+        /* Das Kreuz muss links stehen und der Fleck rechts, sonst verschwindet er nicht.
+           Beide stehen so weit auseinander wie möglich, auf dem Handy etwa 5,5 cm wie im Buch. */
+        .blinder-fleck {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-self: stretch;
+            margin: 0 -10px 26px;
+            color: #111;
+        }
+
+        .blinder-fleck svg {
+            display: block;
+            height: 38px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift: etwas kleiner und enger gesetzt, damit sie in eine Zeile passt -->
+            <h1 class="title" style="font-size: clamp(21px, 7vw, 31px); letter-spacing: 0.05em;">Buß- &amp; Bettag</h1>
+
+            <!-- Links das Kreuz, rechts der Fleck, dazwischen bleibt es leer -->
+            <div class="blinder-fleck" role="img" aria-label="Links ein kleines schwarzes Kreuz, rechts ein runder schwarzer Fleck">
+                <svg viewBox="0 0 26 38" fill="currentColor">
+                    <path d="M10.4 0h5.2l-1 11.2 11.4-1v5.2l-11.4-1L15.8 38h-5.6l1.2-23.6-11.4 1v-5.2l11.4 1z"/>
+                </svg>
+                <svg viewBox="0 0 30 38" fill="currentColor">
+                    <circle cx="15" cy="19" r="15"/>
+                </svg>
+            </div>
+
+            <!-- Haupttext mit großem Anfangsbuchstaben und Anleitung -->
+            <div class="content-blocks">
+                <div class="text-blue">
+                    <span class="initiale" style="margin-bottom: 12px;">V</span>ergebung ist wie ein blinder Fleck.
+                    <span class="highlight-yellow" style="clear: both;">Linkes Auge schließen&nbsp;– fest auf das Kreuz sehen&nbsp;– Abstand verändern und der tiefschwarze Fleck unserer weißen Weste verschwindet.</span>
+                    Was nagt wie ein Wurm am Gewissen? Was zerkaut unser Selbstbild? Wo hat Schuld Macht über uns?
+                    <div style="margin-top: 14px;">Aus Güte und Gnade hat Gott einen blinden Fleck für unsere Fehler. Seine Vergebung bricht die Macht unserer Schuld, damit wir frei und besser als unsere Taten werden.</div>
+                </div>
+
+                <!-- Gebet -->
+                <div class="text-purple" style="margin-bottom: 0; text-wrap: balance;">
+                    <b>Vergib uns unsere Schuld und gib uns blinde Flecken für unsere&nbsp;Nächsten.</b>
+                    <div><i>Amen</i></div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Bild -->
+                <img src="../bilder/wandschloss.jpg" alt="Rundes, abgeblättertes Metallschloss in einer roten Backsteinwand, es sieht aus wie ein Auge" class="promenade-img">
+
+                <!-- Frage -->
+                <div class="text-purple" style="text-wrap: balance;">Und? Hast du ein Auge&nbsp;zugedrückt?</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../index.html" class="share-btn">Zurück</a>
+        <img src="../bilder/siegel.png" alt="Siegel" class="siegel-img">
+    </div>
+
+</body>
+</html>
