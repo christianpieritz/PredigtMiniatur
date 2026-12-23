@@ -91,7 +91,7 @@ const predigten = [
     { datum: "2027-09-12", titel: "16. Sonntag n. Trinitatis",      stichwort: "Lobjubeln ≠ Lobhudeln",      vorschau: "Freude und Jubel wie Sekt und Korken...", link: "sonntage/lobjubeln.html" },
     { datum: "2027-09-19", titel: "17. Sonntag n. Trinitatis",      stichwort: "Untiefen",                   vorschau: "Wo kannst du über Wasser laufen?", link: "sonntage/untiefen.html" },
     { datum: "2027-09-26", titel: "18. Sonntag n. Trinitatis",      stichwort: "Gebote",                     vorschau: "Wenigstens die 10 Gebote gehalten?", link: "sonntage/gebote.html" },
-    { datum: "2027-10-03", titel: "Erntedank",                      stichwort: "Erntedank",                  vorschau: "", link: "" },
+    { datum: "2027-10-03", titel: "Erntedank",                      stichwort: "Erntedank",                  vorschau: "Was siehst du? Den Fleck?", link: "sonntage/erntedank.html" },
     { datum: "2028-10-22", titel: "19. Sonntag n. Trinitatis",      stichwort: "Geld oder Leben",            vorschau: "Angst wohnt nicht nur im Kopf...", link: "sonntage/geldoderleben.html" },
     { datum: "2027-10-10", titel: "20. Sonntag n. Trinitatis",      stichwort: "Poesie des Alters",          vorschau: "Wenn der Mandelbaum blüht...", link: "sonntage/poesiedesalters.html" },
     { datum: "2027-10-17", titel: "21. Sonntag n. Trinitatis",      stichwort: "Gott bekriegt den Krieg",    vorschau: "Schwerter zu Pflugscharen – oder umgekehrt?", link: "sonntage/krieg.html" },
