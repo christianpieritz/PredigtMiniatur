@@ -68,7 +68,7 @@ const predigten = [
     { datum: "2027-05-23", titel: "Trinitatis",                     vorschau: "1 + 1 + 1 = 1?", link: "sonntage/trinitaetsrechner.html" },
     { datum: "2027-05-30", titel: "1. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-06", titel: "2. Sonntag n. Trinitatis",       vorschau: "", link: "" },
-    { datum: "2027-06-13", titel: "3. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-06-13", titel: "3. Sonntag n. Trinitatis",       vorschau: "Leerer Kühlschrank, volles Herz...", link: "sonntage/soehne.html" },
     { datum: "2027-06-20", titel: "4. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-06-27", titel: "5. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-04", titel: "6. Sonntag n. Trinitatis",       vorschau: "", link: "" },
