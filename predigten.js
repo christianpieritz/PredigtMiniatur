@@ -60,7 +60,7 @@ const predigten = [
     { datum: "2027-05-01", titel: "Tag der Arbeit",                 vorschau: "Lebst du, um zu arbeiten?", link: "sonntage/keinezeit.html" },
     { datum: "2027-05-02", titel: "Rogate",                         vorschau: "", link: "" },
     { datum: "2027-05-06", titel: "Christi Himmelfahrt",            vorschau: "", link: "" },
-    { datum: "2027-05-09", titel: "Exaudi",                         vorschau: "", link: "" },
+    { datum: "2027-05-09", titel: "Exaudi",                         vorschau: "Worauf hörst du im lauten Alltag?", link: "sonntage/gehoeren.html" },
     { datum: "2027-05-16", titel: "Pfingstsonntag",                 vorschau: "", link: "" },
     { datum: "2027-05-17", titel: "Pfingstmontag",                  vorschau: "", link: "" },
 
