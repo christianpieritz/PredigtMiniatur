@@ -73,7 +73,7 @@ const predigten = [
     { datum: "2027-06-27", titel: "5. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-04", titel: "6. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-07-11", titel: "7. Sonntag n. Trinitatis",       vorschau: "", link: "" },
-    { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       vorschau: "", link: "" },
+    { datum: "2027-07-18", titel: "8. Sonntag n. Trinitatis",       vorschau: "Geht der ›Leibhaftige‹ um in der Welt?", link: "sonntage/leibhaftige.html" },
     { datum: "2027-07-25", titel: "9. Sonntag n. Trinitatis",       vorschau: "", link: "" },
     { datum: "2027-08-01", titel: "10. Sonntag n. Trinitatis",      vorschau: "", link: "" },
     { datum: "2027-08-08", titel: "11. Sonntag n. Trinitatis",      vorschau: "", link: "" },
