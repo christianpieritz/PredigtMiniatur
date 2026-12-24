@@ -8,6 +8,16 @@
 const predigtenZeigen = "nein";
 
 
+// === SCHALTER: LEBENSTHEMEN AUF DER STARTSEITE ===
+//
+// "ja"    Auf der Startseite steht „Oder sag mir: Wie geht es dir?“ mit dem Link zu den Lebensthemen.
+// "nein"  Auf der Startseite steht „Nimm dir einen Moment für dich.“
+//
+// Die Seite lebensthemen.html selbst bleibt immer über ihren Link erreichbar.
+
+const lebensthemenZeigen = "nein";
+
+
 // === LISTE DER PREDIGTMINIATUREN ===
 //
 // Jede Zeile ist ein Sonn- oder Feiertag.

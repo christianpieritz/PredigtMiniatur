@@ -73,6 +73,12 @@
             line-height: 1.6;
         }
 
+        .intro a {
+            color: var(--rot);
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
         /* === AKTUELLE PREDIGTMINIATUR === */
         .predigt {
             margin: 25px 0;
@@ -115,6 +121,14 @@
         html:not(.ohne-predigten) .nur-strand,
         .ohne-predigten .predigt,
         .ohne-predigten .predigt-hinweis {
+            display: none;
+        }
+
+        /* === SCHALTER für die Lebensthemen in predigten.js ===
+           "ja":   der Link zu den Lebensthemen ist zu sehen
+           "nein": stattdessen steht dort „Nimm dir einen Moment für dich.“ */
+        html:not(.mit-lebensthemen) .lebensthemen,
+        .mit-lebensthemen .moment {
             display: none;
         }
 
@@ -171,14 +185,18 @@
     <!-- Zählt die Besuche, ohne Cookies -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="51b90591-9e71-46f5-83ed-73d4d87147ba"></script>
 
-    <!-- Schalter und Liste der Predigten: beides in predigten.js ändern -->
+    <!-- Beide Schalter und die Liste der Predigten: alles in predigten.js ändern -->
     <script src="predigten.js"></script>
 
-    <!-- Fragt den Schalter ab, bevor die Seite erscheint, hier muss nichts geändert werden -->
+    <!-- Fragt die Schalter ab, bevor die Seite erscheint, hier muss nichts geändert werden -->
     <script>
         if (predigtenZeigen.toLowerCase() === "nein") {
             document.documentElement.classList.add("ohne-predigten");
             document.title = "Geistlicher Strand·Begleiter";
+        }
+
+        if (lebensthemenZeigen.toLowerCase() === "ja") {
+            document.documentElement.classList.add("mit-lebensthemen");
         }
     </script>
 </head>
@@ -201,7 +219,7 @@
     </div>
 
     <div class="intro">
-        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. <span class="nur-strand">Nimm dir einen Moment für dich.</span></p>
+        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. <span class="nur-strand moment">Nimm dir einen Moment für dich.</span><span class="lebensthemen">Oder sag mir: <a href="lebensthemen.html">Wie geht es dir?</a></span></p>
     </div>
 
     <!-- Datum, Titel, Vorschau und Link kommen aus der Datei predigten.js -->

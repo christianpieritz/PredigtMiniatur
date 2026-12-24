@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lebensthemen</title>
+
+    <link rel="stylesheet" href="stil.css">
+
+    <!-- Ausnahmen nur für diese Seite -->
+    <style>
+        .title { letter-spacing: 0.1em; }
+
+        /* Frage über den Knöpfen */
+        .text-purple { color: var(--rot); }
+
+        /* Bild flach zuschneiden, damit die Knöpfe gleich zu sehen sind */
+        .promenade-img { aspect-ratio: 2 / 1; object-fit: cover; }
+
+        /* Knöpfe untereinander */
+        .themen {
+            display: grid;
+            gap: 12px;
+            width: 100%;
+            margin-bottom: 25px;
+        }
+
+        .themen a {
+            padding: 14px 12px;
+            border-radius: 4px;
+            color: var(--hintergrund);
+            font-family: 'Cinzel', serif;
+            font-size: 15.5px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            line-height: 1.25;
+            text-align: center;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        /* Farben der beiden Gruppen */
+        .schwer a { background-color: var(--text); }
+        .gut a { background-color: var(--gold); }
+
+        /* Farbe beim Antippen */
+        .themen a:active { background-color: var(--rot); }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+            <h1 class="title">Lebensthemen</h1>
+
+            <img src="bilder/strandweit.jpg" alt="Weiter Strand an der Ostsee" class="promenade-img">
+
+            <div class="text-purple">Was ist gerade bei dir dran?</div>
+
+            <!-- Neues Thema: eine Zeile kopieren, Link und Wort ändern -->
+
+            <!-- Gutes -->
+            <nav class="themen gut">
+                <a href="sonntage/himmelspost.html">Zuspruch</a>
+                <a href="sonntage/segensdemenz.html">Dank</a>
+                <a href="weitere/verliebte.html">Verliebt</a>
+            </nav>
+
+            <!-- Schweres -->
+            <nav class="themen schwer">
+                <a href="sonntage/untiefen.html">Angst</a>
+                <a href="weitere/gotteskinder.html">Schuld</a>
+                <a href="sonntage/herbsttrauer.html">Tod</a>
+            </nav>
+        </div>
+    </div>
+
+    <div class="share-container">
+        <a href="index.html" class="share-btn">Zurück</a>
+        <img src="bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+</body>
+</html>
