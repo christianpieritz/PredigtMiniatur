@@ -137,6 +137,13 @@
             top: 25%;
         }
 
+        /* === HEILIGABEND ===
+           Am 24. Dezember 2026 steht die Weihnachtsminiatur an der Stelle des Titelbildes */
+        html:not(.heiligabend) .nur-heiligabend,
+        .heiligabend .cover:not(.nur-heiligabend) {
+            display: none;
+        }
+
         /* === NAVIGATION: zwei Spalten, auf dem Handy eine === */
         nav {
             display: grid;
@@ -198,6 +205,12 @@
         if (lebensthemenZeigen.toLowerCase() === "ja") {
             document.documentElement.classList.add("mit-lebensthemen");
         }
+
+        // Nur am 24. Dezember 2026: Weihnachtsminiatur statt Titelbild.
+        // Am nächsten Tag erscheint von selbst wieder das gewohnte Bild.
+        if (new Date().toLocaleDateString("de-DE") === "24.12.2026") {
+            document.documentElement.classList.add("heiligabend");
+        }
     </script>
 </head>
 <body>
@@ -216,6 +229,11 @@
     <div class="cover nur-strand">
         <img src="bilder/Cover-Strand.jpg" alt="Cover" loading="lazy">
         <p>Haltestellen für deinen Glauben in den Kaiserbädern.</p>
+    </div>
+
+    <!-- Weihnachtsminiatur, nur an Heiligabend zu sehen. Der Text bei alt wird blinden Menschen vorgelesen. -->
+    <div class="cover nur-heiligabend">
+        <img src="bilder/heiligabend.jpg" loading="lazy" alt="MitMenschlichkeit Gottes. Manch Großer trägt Status, Ehre, Allmachtsgespinste unbeugsam wie eine Rüstung. Wer die Kleinen liebt, macht sich klein. Wie der Vater vor dem Kind: Auf Knien, auf Augenhöhe. Man braucht echte Größe, um sich klein zu machen. Weihnachten macht sich der Größte klein, geht in die Knie in Krippe und Kreuz. MitMenschlichkeit Gottes. Knackt unser Knie vor Mitmenschlichkeit, zeigt die Seele himmlische Größe. Frohe Weihnachten.">
     </div>
 
     <div class="intro">
