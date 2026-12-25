@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoptiert</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Nur für diese Seite: Stimmen im Text und Zeichnung -->
+    <style>
+        /* Der Mensch, dem ich begegne */
+        .gast { color: #B84300; }
+
+        /* Der Pastor */
+        .pastor { color: #866300; }
+
+        /* Jemand Drittes: die Leute vom Heim */
+        .stimme { font-style: italic; }
+
+        /* Text linksbündig, mit Abstand zwischen den Absätzen */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Adoptiert</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast, stimme und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">E</span>in älterer Mann, der Tod in Sichtweite.
+                        Mit 3&nbsp;Jahren war er auf dem Flüchtlingstreck, dann ausgemergelt im Kinderheim:
+                        <span class="gast">›Keine Lebenserwartung – lohnt sich nicht für eine Adoption, sagte man.‹</span> <span class="gast">›Aber 2&nbsp;wollten mich, trotzdem!
+                        Das halbtote Bündel Knochen‹</span>, erzählt er mit Tränen in den Augen.
+                    </p>
+                    <p>
+                        Über ein Jahr besuchten die drei das Heim:
+                        <span class="stimme">›Haben Sie sich ein anderes Kind geholt?‹</span> – fragte man und staunte ungläubig.
+                    </p>
+                    <p>
+                        <span class="gast">›Ich war gewollt, Sie haben an mich geglaubt.‹</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/adoptiert.png" alt="Zeichnung: ein leeres Kinderbett mit Gittern und Rollen" class="zeichnung">
+
+                <!-- Gedanke -->
+                <div class="text-purple"><span class="pastor">›Sie haben geliebt, wie Gott liebt.‹</span> (Ezechiel&nbsp;16,4–6)</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
