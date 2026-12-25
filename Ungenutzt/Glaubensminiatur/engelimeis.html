@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engel in den Kaiserbädern</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+
+    <!-- Nur für diese Seite: langer Titel, Stimmen im Text und Zeichnung -->
+    <style>
+        /* Langer Titel, engere Buchstaben */
+        .title { letter-spacing: 0.08em; }
+
+        /* Der Mensch, dem ich begegne */
+        .gast { color: #B84300; }
+
+        /* Der Pastor */
+        .pastor { color: #866300; }
+
+        /* Text linksbündig */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Engel in den Kaiserbädern</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">I</span>m Beerdigungsgespräch erzählt die Witwe:
+                        <span class="gast">›Mein Mann ist als kleiner Junge in einem zugefrorenen See eingebrochen.
+                        Das Eis brach immer weiter und er hat gekämpft und gebetet.‹</span>
+                    </p>
+                    <p>
+                        <span class="pastor">›Wie hat er sich gerettet?‹</span>
+                    </p>
+                    <p>
+                        <span class="gast">›Er hat sich nicht gerettet.<br>Er war plötzlich an Land.‹</span>
+                    </p>
+                    <p>
+                        <span class="pastor">›Zum Glück.‹</span>
+                    </p>
+                    <p>
+                        <span class="gast">›Er sagte ein Leben lang:<br>Zwei Engel waren da.‹</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/engelimeis.png" alt="Zeichnung: ein Junge im Wasser streckt die Hand aus, vor ihm betet ein Engel" class="zeichnung">
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Kein Glück, sondern Gott.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
