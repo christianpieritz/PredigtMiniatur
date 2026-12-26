@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PredigtMiniatur</title>
+    <title>Geistlicher Strand·Begleiter</title>
 
     <!-- Für Suchmaschinen: Beschreibung und Name -->
     <meta name="description" content="PredigtMiniatur von Christian Pieritz: ein geistlicher StrandBegleiter mit Haltestellen für deinen Glauben in den Kaiserbädern auf Usedom.">
@@ -32,7 +32,7 @@
             text-align: center;
         }
 
-        h1, h2, .cover p, .knopf, nav a {
+        h1, .cover p, nav a {
             font-family: 'Cinzel', serif;
             font-weight: 700;
             letter-spacing: 0.1em;
@@ -58,7 +58,7 @@
 
         .cover p {
             position: absolute;
-            top: 15%;
+            top: 25%;
             left: 50%;
             transform: translate(-50%, -50%);
             width: 85%;
@@ -71,70 +71,6 @@
         .intro {
             font-size: clamp(15px, 4.5vw, 17px);
             line-height: 1.6;
-        }
-
-        .intro a {
-            color: var(--rot);
-            font-weight: bold;
-            white-space: nowrap;
-        }
-
-        /* === AKTUELLE PREDIGTMINIATUR === */
-        .predigt {
-            margin: 25px 0;
-            padding: 10px;
-            border: 1px solid rgba(122, 92, 46, 0.3);
-            border-radius: 6px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-            line-height: 1.5;
-        }
-
-        .predigt .datum {
-            color: var(--gold);
-            font-weight: bold;
-        }
-
-        .predigt h2 {
-            margin: 5px 0;
-            color: var(--rot);
-            font-size: clamp(18px, 5.5vw, 22px);
-            line-height: 1.3;
-            text-transform: uppercase;
-            overflow-wrap: break-word;
-        }
-
-        .knopf {
-            display: inline-block;
-            margin-top: 6px;
-            padding: 8px 20px;
-            background-color: var(--rot);
-            color: var(--hintergrund);
-            border-radius: 4px;
-            font-size: 13px;
-            text-decoration: none;
-            text-transform: uppercase;
-        }
-
-        /* === SCHALTER in predigten.js ===
-           "ja":   alles mit class="nur-strand" ist ausgeblendet
-           "nein": alles zur Predigt ist ausgeblendet */
-        html:not(.ohne-predigten) .nur-strand,
-        .ohne-predigten .predigt,
-        .ohne-predigten .predigt-hinweis {
-            display: none;
-        }
-
-        /* === SCHALTER für die Lebensthemen in predigten.js ===
-           "ja":   der Link zu den Lebensthemen ist zu sehen
-           "nein": stattdessen steht dort „Nimm dir einen Moment für dich.“ */
-        html:not(.mit-lebensthemen) .lebensthemen,
-        .mit-lebensthemen .moment {
-            display: none;
-        }
-
-        /* Auf dem Titelbild des StrandBegleiters steht der Text etwas tiefer */
-        .cover.nur-strand p {
-            top: 25%;
         }
 
         /* === WEIHNACHTEN ===
@@ -173,7 +109,7 @@
         }
 
         /* Farbe beim Antippen */
-        nav a:active, .knopf:active {
+        nav a:active {
             background-color: #5E4622;
         }
 
@@ -192,20 +128,7 @@
     <!-- Zählt die Besuche, ohne Cookies -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="51b90591-9e71-46f5-83ed-73d4d87147ba"></script>
 
-    <!-- Beide Schalter und die Liste der Predigten: alles in predigten.js ändern -->
-    <script src="predigten.js"></script>
-
-    <!-- Fragt die Schalter ab, bevor die Seite erscheint, hier muss nichts geändert werden -->
     <script>
-        if (predigtenZeigen.toLowerCase() === "nein") {
-            document.documentElement.classList.add("ohne-predigten");
-            document.title = "Geistlicher Strand·Begleiter";
-        }
-
-        if (lebensthemenZeigen.toLowerCase() === "ja") {
-            document.documentElement.classList.add("mit-lebensthemen");
-        }
-
         // Nur an diesen drei Tagen: Weihnachtsminiatur statt Titelbild.
         // Danach erscheint von selbst wieder das gewohnte Bild.
         const weihnachtstage = ["24.12.2026", "25.12.2026", "26.12.2026"];
@@ -217,18 +140,10 @@
 </head>
 <body>
 
-    <!-- Überschrift und Titelbild, wenn der Schalter auf "ja" steht -->
-    <h1 class="predigt-hinweis">Predigt · Miniatur</h1>
+    <!-- Überschrift und Titelbild -->
+    <h1>Geistlicher<br>Strand·Begleiter</h1>
 
-    <div class="cover predigt-hinweis">
-        <img src="bilder/Cover.jpg" alt="Cover" loading="lazy">
-        <p>Ein geistlicher StrandBegleiter und PredigtMiniaturen jeden Sonn- &amp; Feiertag.</p>
-    </div>
-
-    <!-- Überschrift und Titelbild, wenn der Schalter auf "nein" steht -->
-    <h1 class="nur-strand">Geistlicher<br>Strand·Begleiter</h1>
-
-    <div class="cover nur-strand">
+    <div class="cover">
         <img src="bilder/Cover-Strand.jpg" alt="Cover" loading="lazy">
         <p>Haltestellen für deinen Glauben in den Kaiserbädern.</p>
     </div>
@@ -239,15 +154,7 @@
     </div>
 
     <div class="intro">
-        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. <span class="nur-strand moment">Nimm dir einen Moment für dich.</span><span class="lebensthemen">Oder sag mir: <a href="lebensthemen.html">Was ist gerade bei dir dran?</a></span></p>
-    </div>
-
-    <!-- Datum, Titel, Vorschau und Link kommen aus der Datei predigten.js -->
-    <div class="predigt">
-        <p class="datum" id="datum"></p>
-        <h2 id="titel">Predigtminiatur</h2>
-        <p id="vorschau"></p>
-        <a class="knopf" id="link">Weiterlesen</a>
+        <p>Wenn Du in den Kaiserbädern unterwegs bist, klicke auf den jeweiligen Ort. Nimm dir einen Moment für dich.</p>
     </div>
 
     <nav>
@@ -268,40 +175,5 @@
         <a href="pfeife.html"><img src="bilder/siegel.png" alt="Siegel"></a>
         <p class="copyright">© Christian Pieritz</p>
     </footer>
-
-    <!-- Zeigt die aktuelle Predigt an, hier muss nichts geändert werden -->
-    <script>
-        // Nur fertige Predigten nehmen, also Zeilen mit einem Link, und nach Datum sortieren
-        const fertige = predigten.filter((predigt) => predigt.link !== "");
-        fertige.sort((a, b) => a.datum.localeCompare(b.datum));
-
-        // Gezeigt wird die letzte Predigt, deren Tag schon gekommen ist.
-        // Vor dem ersten Datum wird die erste Predigt angekündigt.
-        const heute = new Date();
-        let aktuell = fertige[0];
-
-        for (const predigt of fertige) {
-            if (new Date(predigt.datum + "T00:00") <= heute) {
-                aktuell = predigt;
-            }
-        }
-
-        // Aus 2027-01-06 wird 06.01.2027
-        const [jahr, monat, tag] = aktuell.datum.split("-");
-
-        // Groß steht das Stichwort, klein darüber der Sonn- oder Feiertag mit Datum.
-        // Heißen beide gleich, zum Beispiel Epiphanias, steht darüber nur das Datum.
-        const ueberschrift = aktuell.stichwort || aktuell.titel;
-        let zeile = tag + "." + monat + "." + jahr;
-
-        if (ueberschrift !== aktuell.titel) {
-            zeile = aktuell.titel + ", " + zeile;
-        }
-
-        document.getElementById("datum").textContent = zeile;
-        document.getElementById("titel").textContent = ueberschrift;
-        document.getElementById("vorschau").textContent = aktuell.vorschau;
-        document.getElementById("link").href = aktuell.link;
-    </script>
 </body>
 </html>
