@@ -224,7 +224,7 @@ body {
 }
 
 
-/* === SEITENENDE: Zurück-Knopf, Siegel und Copyright === */
+/* === SEITENENDE: Knöpfe, Siegel und Copyright === */
 .share-container {
     display: flex;
     flex-direction: column;
@@ -234,12 +234,21 @@ body {
     margin-bottom: 20px;
 }
 
+/* „Zurück“ und „Teilen“ nebeneinander, siehe teilen.js */
+.knopfreihe {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
 .share-btn {
     margin-bottom: 25px;
     padding: 6px 14px;
     border: 1px solid var(--gold);
     border-radius: 4px;
+    background: none;
     color: var(--gold);
+    cursor: pointer;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.1em;
