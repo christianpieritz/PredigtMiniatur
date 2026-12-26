@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wer’s glaubt?</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Nur für diese Seite: Stimmen im Text und Zeichnung -->
+    <style>
+        /* Der Mensch, dem ich begegne */
+        .gast { color: #B84300; }
+
+        /* Der Pastor */
+        .pastor { color: #866300; }
+
+        /* Linksbündig, mit Abstand zwischen den Absätzen */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Wer’s glaubt?</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">I</span>m leeren Baumarkt ruft eine Kassiererin zur nächsten Kasse:
+                        <span class="gast">›Katholisch?
+                        Wer glaubt denn heute noch an Gott?‹</span> Ich melde mich:
+                        <span class="pastor">›Ich!‹</span>
+                    </p>
+                    <p>
+                        <span class="gast">›Ach, der kann uns auch nicht helfen.‹</span>
+                    </p>
+                    <p>
+                        <span class="pastor">›Doch, das tut er oft genug.‹</span>
+                    </p>
+                    <p>
+                        Bitte, Danke, schönen Feierabend.
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/wersglaubt.png" alt="Zeichnung: eine Kassiererin steht an der Kasse und hebt fragend die Hand" class="zeichnung">
+
+                <!-- Pointe -->
+                <div class="text-red-caps">#AlltagsGlaubensbekenntnis</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
