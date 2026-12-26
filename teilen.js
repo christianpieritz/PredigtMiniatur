@@ -4,9 +4,11 @@
 // Geteilt wird das Bild aus dem Ordner teilen, das so heißt wie die Seite:
 // sonntage/pfingsten.html teilt teilen/pfingsten.jpg
 //
-// Neue Miniatur:  Bild in den Ordner teilen legen und unten in die Seite,
-//                 vor </body>, diese Zeile setzen:
-//                 <script src="../teilen.js"></script>
+// Neue Miniatur:  das Bild in den Ordner teilen legen. Der Knopf ist in der Vorlage schon eingebaut.
+//                 Fehlt das Bild, erscheint beim Antippen nichts.
+
+// Dieser Text wird mit dem Bild verschickt
+const teilenText = "PredigtMiniatur.de";
 
 // Diese Miniaturen haben im Buch zwei Seiten, das zweite Bild heißt zum Beispiel komplimente-2.jpg
 const zweiSeiten = ["komplimente"];
@@ -45,7 +47,7 @@ teilen.addEventListener("click", async () => {
     try {
         const bilder = await Promise.all(bildnamen.map(bildLaden));
         if (navigator.canShare && navigator.canShare({ files: bilder })) {
-            await navigator.share({ files: bilder });
+            await navigator.share({ files: bilder, text: teilenText });
         } else {
             bilder.forEach(speichern);
         }
