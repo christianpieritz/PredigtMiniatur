@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lebensreise</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+
+    <!-- Nur für diese Seite: Titel, Stimmen im Text und Zeichnung -->
+    <style>
+        /* Langer Titel, engere Buchstaben */
+        .title { letter-spacing: 0.08em; }
+
+        /* Der Mensch, dem ich begegne, und der Pastor */
+        .gast { color: #B84300; }
+        .pastor { color: #866300; }
+
+        /* Linksbündig, mit Abstand zwischen den Absätzen */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Lebensreise</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">D</span>ie sympathisch verpeilte Planung einer Reise:
+                        Holzklasse, keine Fördermittel, abenteuerlicher Planungsstand.
+                        Aber bezahlbar und alle haben Lust dazu.
+                    </p>
+                    <p>
+                        <span class="gast">›Wir reisen ohne Luxus – aber mit Würde!‹</span>
+                    </p>
+                    <p>
+                        <span class="pastor">›Könnte Jesu Lebensmotto sein.‹</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/lebensreise.png" alt="Zeichnung: ein barfüßiger Mann in geflickter Hose trägt eine Krone und streckt einladend die Hand aus" class="zeichnung">
+
+                <!-- Gedanke -->
+                <div class="text-purple">Ein göttlicher Lebensstil?</div>
+
+                <!-- Pointe -->
+                <div class="text-red-caps">Ohne Luxus – aber mit Würde.</div>
+
+                <!-- Gedanke -->
+                <div class="text-purple">Auch für andere?</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
