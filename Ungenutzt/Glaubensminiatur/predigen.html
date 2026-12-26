@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predigen</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+
+    <!-- Nur für diese Seite: Stimmen im Text und Zeichnung -->
+    <style>
+        /* Der Mensch, dem ich begegne */
+        .gast { color: #B84300; }
+
+        /* Der Pastor */
+        .pastor { color: #866300; }
+
+        /* Text linksbündig */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">Predigen</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">I</span>m Wandelgang der Kirche, ein Gast.
+                        <span class="gast">›Vor anderthalb Jahren war ich im Gottesdienst hier.
+                        Ich bin eigentlich nicht in der Kirche.
+                        Sie sprachen über Daniel in der Löwengrube, da dachte ich:
+                        Kennt der mich?
+                        Woher weiß er das?
+                        Da hab ich zum ersten Mal verstanden, was Glauben ist – erinnern Sie sich?‹</span>
+                    </p>
+                    <p>
+                        Das war vor knapp 100 Predigten…
+                    </p>
+                    <p>
+                        <span class="pastor">›Predigen ist die Kunst, zugleich auf Herz und Kopf zu zielen und die Seele zu treffen.‹</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/predigen.png" alt="Zeichnung: ein Pfeil fliegt aus einer Wolke, seine Spitze ist ein Herz" class="zeichnung">
+
+                <!-- Pointe -->
+                <div class="text-red-caps">…nur führen wir nicht den Pfeil.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
