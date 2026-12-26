@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BesserGlauberei</title>
+
+    <!-- Gestaltung für alle Seiten -->
+    <link rel="stylesheet" href="../../stil.css">
+
+    <!-- Kleines Symbol im Browser-Tab -->
+    <link rel="icon" href="../../icon-192.png">
+
+    <!-- Nur für diese Seite: Titel, Stimmen im Text und Zeichnung -->
+    <style>
+        /* Langer Titel, engere Buchstaben */
+        .title { letter-spacing: 0.02em; font-size: clamp(21px, 6.4vw, 30px); }
+
+        /* Der Mensch, dem ich begegne, und der Pastor */
+        .gast { color: #B84300; }
+        .pastor { color: #866300; }
+
+        /* Linksbündig, mit Abstand zwischen den Absätzen */
+        .erzaehlung .text-blue { text-align: left; }
+        .erzaehlung p { margin-bottom: 0.6em; }
+
+        .zeichnung {
+            display: block;
+            width: auto;
+            max-width: 75%;
+            max-height: 300px;
+            margin: 10px 0 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Überschrift -->
+            <h1 class="title">BesserGlauberei</h1>
+
+            <!-- Haupttext, die Stimmen sind farbig: gast und pastor -->
+            <div class="content-blocks erzaehlung">
+                <div class="text-blue">
+                    <p>
+                        <span class="initiale">E</span>ine Rückmeldung nach dem Gottesdienst im frommen Gewand:
+                        <span class="gast">›Das war doch wohl keine Predigt, man muss doch jedes Mal direkt sagen, dass Christus für unsere Sünden gestorben ist.
+                        Immer.
+                        Jedes Mal.
+                        Sonst wissen das die anderen doch nicht.‹</span>
+                    </p>
+                    <p>
+                        Ich erkläre mich, weite den Blick auf Gott und kassiere eine Gardinenpredigt.
+                    </p>
+                    <p>
+                        <span class="pastor">›Wenn der Heiligenschein zu fest sitzt, engt er vielleicht das Gehirn ein, oft auch das Herz.‹</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <!-- Thesenkreuz -->
+                <div class="footer-center">
+                    <img src="../../bilder/thesenkreuz.svg" alt="Thesenkreuz" class="siegel-kreuz-gross">
+                </div>
+
+                <!-- Zeichnung -->
+                <img src="bilder/besserglauberei.png" alt="Zeichnung: ein wütender Mann mit einem Heiligenschein, der eng auf der Stirn sitzt" class="zeichnung">
+
+                <!-- Pointe -->
+                <div class="text-red-caps">…hätte ich sagen sollen.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Seitenende: bleibt immer gleich -->
+    <div class="share-container">
+        <a href="../../index.html" class="share-btn">Zurück</a>
+        <img src="../../bilder/siegel.png" alt="Siegel" class="siegel-img">
+        <p class="copyright">© Christian Pieritz</p>
+    </div>
+
+</body>
+</html>
